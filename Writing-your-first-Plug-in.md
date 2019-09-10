@@ -1,5 +1,3 @@
-# Writing your first Plug-in
-
 In order to extend the functionality of the HDPS system, it is possible to write your own plug-ins and add them to the system. The first step to doing so would be to decide what kind of plug-in you want to write. There are five possible types of plug-ins:
 
 ## View Plug-in
