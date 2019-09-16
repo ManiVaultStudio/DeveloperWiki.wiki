@@ -31,7 +31,11 @@ An example of how to write a Data Plugin is given here: https://github.com/hdps/
 __Be aware that in most cases it will not be necessary to write a Data Plugin. Many types of data can be stored as Point Data which is available by default in the library.__
 
 ## Loader Plug-in
+A Loader Plugin is used for loading data into the system. It automatically gets added to the menu options and once triggered will launch the logic defined in the plugin for loading the appropriate data. Typical implementations launch a file explorer window to select the file the user wants to load, then processes it to be in the desired format and passes the data to the core system where it is stored in the central data manager.
 
+An example of how to write a Loader Plugin is given here: https://github.com/hdps/ExampleLoaderPlugin
 
 ## Writer Plug-in
+A Writer Plugin is used for writing data from the system to disk. It automatically gets added to the menu options and once triggered will launch the logic defined in the plugin for writing the data. Typical implementations launch a file explorer window to decide under which file name and where the data will be saved, then prepares the data into the desired output format and saves it to disk.
 
+An example of how to write a Writer Plugin is given here: https://github.com/hdps/ExampleWriterPlugin [TODO]
