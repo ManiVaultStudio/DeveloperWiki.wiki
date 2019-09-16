@@ -19,6 +19,19 @@ An Analysis Plugin is used for controlled computations. These plugins have no di
 An example of how to write an Analysis Plugin is given here: https://github.com/hdps/ExampleAnalysisPlugin
 
 ## Data Plug-in
+A Data Plugin provides a raw data store and a view on this data. It defines a type derived from [RawData]() which contains the actual data. In addition it defines a type derived from [Set]() which provides an indexed subset of the data and is what gets passed to all interested plugins.
+
+Examples of data plugins would be:
+* Point data
+* Image data
+* Volume data
+
+An example of how to write a Data Plugin is given here: https://github.com/hdps/ExampleDataPlugin
+
+__Be aware that in most cases it will not be necessary to write a Data Plugin. Many types of data can be stored as Point Data which is available by default in the library.__
+
 ## Loader Plug-in
+
+
 ## Writer Plug-in
 
