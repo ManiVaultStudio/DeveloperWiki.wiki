@@ -35,7 +35,7 @@ Additionally, a complementary public library is generated which provides:
 | FCS Loader      | Loader | :heavy_check_mark: | :heavy_check_mark: |
 | Example Loader  | Loader | :heavy_check_mark: | :heavy_check_mark: |
 | HDF5 Loader     | Loader | :heavy_check_mark: | :heavy_check_mark: |
-| MTG-Meta Loader | Loader | :heavy_check_mark: | :x: |
+| MTG-Meta Loader | Loader | :heavy_check_mark: | :heavy_check_mark: |
 | Point Data   | Data | :heavy_check_mark: | :heavy_check_mark: |
 | Cluster Data | Data | :heavy_check_mark: | :heavy_check_mark: |
 | Image Data   | Data | :heavy_check_mark: | :x: |
