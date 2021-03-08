@@ -1,0 +1,3 @@
+* **HDPS launches with a warning my graphics card does not support OpenGL 3.3**
+
+OpenGL version 3.3 is required to run many of the plugins in HDPS. Graphics cards produced after 2010 should have support for this. If you have a graphics card that should have support, make sure to update your graphics card drivers from the manufacturers website. If you are on a laptop that has a dedicated graphics card, it is possible the integrated graphics card is being used in stead. Check out [this](https://support.serato.com/hc/en-us/articles/202305784-Changing-graphics-card-settings-to-use-your-dedicated-GPU-on-a-Windows-computer-) website to change your computer to use the dedicated card by default.
