@@ -1,11 +1,11 @@
 [Home]()
 
 # Tutorial
-[Installing ManiVault]()
+[Installing ManiVault]()\
 [Getting started]()
 
 # Core interaction
-[Dataset Creation]()
+[Dataset Creation]()\
 [Event handling]()
 
 # Building plugins
