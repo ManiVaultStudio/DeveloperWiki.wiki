@@ -1,5 +1,4 @@
 [Home]()
 
-### Tutorial
-***
+# Tutorial
 [Installing ManiVault]()
