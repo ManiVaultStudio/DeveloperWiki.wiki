@@ -1,4 +1,4 @@
-# HDPS
+# ManiVault
 
 ## Introduction
 
