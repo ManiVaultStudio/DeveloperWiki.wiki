@@ -6,7 +6,7 @@
 [Getting started]()
 
 # Core interaction
-[Dataset Creation]()
+[Dataset Creation](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Creation)
 
 [Event handling]()
 
