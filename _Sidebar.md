@@ -1,7 +1,7 @@
 [Home]()
 
 # Tutorial
-[Installing ManiVault]()\
+[Installing ManiVault]()<br />
 [Getting started]()
 
 # Core interaction
