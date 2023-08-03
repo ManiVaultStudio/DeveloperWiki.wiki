@@ -15,4 +15,5 @@
 
 # Additional Topics
 [FAQ](https://github.com/ManiVaultStudio/PublicWiki/wiki/FAQ)
+
 [Available Plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Available-Plugins)
