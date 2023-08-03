@@ -9,6 +9,9 @@ The system allows for creating custom visualization applications tailored especi
 Applications are composed of a number of modular 'lego-brick' plug-ins, that can be combined to fit your needs.
 The plug-ins are fully self-encapsulated, but can communicate through a common core.
 
+## Using the system
+You can get started using the system with a selection of plug-ins right now by downloading the [ManiVault Studio Installer](installer link).
+
 ## Requirements
 
 * Qt 6.3.2 (https://www.qt.io/download)
