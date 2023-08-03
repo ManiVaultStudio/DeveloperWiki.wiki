@@ -1,4 +1,5 @@
-# ManiVault
+![LogoWithText1](https://github.com/ManiVaultStudio/PublicWiki/assets/2978176/733c8d75-f1cc-4609-a39d-dcc8f7fcd6c3)
+(Version 1.0.0)
 
 ## Introduction
 
