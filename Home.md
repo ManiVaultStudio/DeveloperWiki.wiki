@@ -10,7 +10,7 @@ Applications are composed of a number of modular 'lego-brick' plug-ins, that can
 The plug-ins are fully self-encapsulated, but can communicate through a common core.
 
 ## Using the system
-You can get started using the system with a selection of plug-ins right now by downloading the [ManiVault Studio Installer](https://github.com/ManiVaultStudio/Installer/releases).
+You can get started using the system with a selection of plug-ins right now by downloading the [**ManiVault Studio Installer**](https://github.com/ManiVaultStudio/Installer/releases).
 
 ## Developing with the system
 ### Requirements
