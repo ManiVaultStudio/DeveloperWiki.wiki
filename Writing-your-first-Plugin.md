@@ -1,4 +1,4 @@
-In order to extend the functionality of the HDPS system, it is possible to write your own plug-ins and add them to the system. The first step to doing so would be to decide what kind of plug-in you want to write. There are five possible types of plug-ins:
+In order to extend the functionality of the ManiVault system, it is possible to write your own plug-ins and add them to the system. The first step to doing so would be to decide what kind of plug-in you want to write. There are five possible types of plug-ins:
 
 ## View Plugin
 A View Plugin is specifically targeted at visualization of some data. Examples of such plugins would be:
