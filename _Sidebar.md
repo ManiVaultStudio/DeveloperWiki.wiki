@@ -6,9 +6,11 @@
 [Getting started]()
 
 # Core interaction
+[Event handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling)
+
 [Dataset Creation](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Creation)
 
-[Event handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling)
+[Dataset events](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events)
 
 # Building plugins
 [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
