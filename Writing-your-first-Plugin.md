@@ -7,7 +7,7 @@ A View Plugin is specifically targeted at visualization of some data. Examples o
 * A 3D volume viewer
 * A chart or histogram
 
-An example of how to write a View Plugin is given here: https://github.com/hdps/ExamplePlugins
+An example of how to write a View Plugin is given here: https://github.com/ManiVaultStudio/ExamplePlugins/tree/master/ExampleView
 
 ## Analysis Plugin
 An Analysis Plugin is used for controlled computations. These plugins have no direct visual output (although their output can be visualized with a View Plugin), but are purely concerned with transformation of input data or generation of new data. Examples of such plugins would be:
@@ -16,7 +16,7 @@ An Analysis Plugin is used for controlled computations. These plugins have no di
 * Generating random points
 * Subsampling input data
 
-An example of how to write an Analysis Plugin is given here: https://github.com/hdps/ExamplePlugins
+An example of how to write an Analysis Plugin is given here: https://github.com/ManiVaultStudio/ExamplePlugins/tree/master/ExampleAnalysis
 
 ## Data Plug-in
 A Data Plugin provides a raw data store and a view on this data. It defines a type derived from [RawData]() which contains the actual data. In addition it defines a type derived from [Set]() which provides an indexed subset of the data and is what gets passed to all interested plugins.
@@ -26,7 +26,7 @@ Examples of data plugins would be:
 * Image data
 * Volume data
 
-An example of how to write a Data Plugin is given here: https://github.com/hdps/ExamplePlugins
+An example of how to write a Data Plugin is given here: https://github.com/ManiVaultStudio/ExamplePlugins/tree/master/ExampleData
 
 __Be aware that in most cases it will not be necessary to write a Data Plugin. Many types of data can be stored as Point Data which is available by default in the library.__
 
@@ -38,7 +38,7 @@ Examples of loader plugins would be:
 * An image loader
 * A binary file loader
 
-An example of how to write a Loader Plugin is given here: https://github.com/hdps/ExamplePlugins
+An example of how to write a Loader Plugin is given here: https://github.com/ManiVaultStudio/ExamplePlugins/tree/master/ExampleLoader
 
 ## Writer Plug-in
 A Writer Plugin is used for writing data from the system to disk. It automatically gets added to the menu options and once triggered will launch the logic defined in the plugin for writing the data. Typical implementations launch a file explorer window to decide under which file name and where the data will be saved, then prepares the data into the desired output format and saves it to disk.
@@ -48,7 +48,7 @@ Examples of writer plugins would be:
 * An image writer
 * A binary file writer
 
-An example of how to write a Writer Plugin is given here: https://github.com/hdps/ExamplePlugins [TODO]
+An example of how to write a Writer Plugin is given here: https://github.com/ManiVaultStudio/ExamplePlugins/tree/master/ExampleWriter
 
 ## Dealing with persistent plugin settings
 The preferred way of saving/restoring persistent plugin settings is to call `hdps::Plugin::setSetting(const QString& path, const QVariant& value)` and `hdps::Plugin::getSetting(const QString& path, const QVariant& defaultValue = QVariant())` from the plugin base class (see examples below). The `path` variable represents the location of the setting (setting groups are established using forward slashes).
