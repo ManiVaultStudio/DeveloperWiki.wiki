@@ -10,6 +10,8 @@ A rough example of how to allow your plugin to accept dropped datasets is given 
 #include <DatasetsMimeData.h>
 #include <QLabel>
 
+using namespace mv;
+
 class ExamplePlugin : public ViewPlugin
     Q_OBJECT
 {
