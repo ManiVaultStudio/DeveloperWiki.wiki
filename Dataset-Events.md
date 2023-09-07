@@ -8,7 +8,7 @@ Events about datasets can be received by registering either for being notified a
 
 
 * [Register for a specific data event on a specific dataset](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events/_edit#registering-for-data-events-on-a-specific-dataset)
-* [Register for all data events](### Registering for data events by data type)
+* [Register for all data events](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-for-all-data-events)
 * [Register for data events by data type](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events/_edit#registering-for-data-events-on-a-specific-dataset)
 
 ### Registering for data events on a specific dataset
