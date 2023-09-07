@@ -33,9 +33,38 @@ connect(&pointDataset, &Dataset<Points>::dataChanged, this, &ExamplePlugin::onDa
 ```
 
 ### Registering for all data events
+Every [plugin class](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin#setting-up-the-plugin) has access to a member variable called `_eventListener` which is defined in its base class. This [EventListener]() can be used to register for any dataset events.
+
+An example header of a view plugin is shown below with the callback function in which events are received:
+```Cpp
+using namespace mv::plugin;
+
+class ExamplePlugin : public ViewPlugin
+{
+    ...
+    void onDatasetEvent(mv::DatasetEvent* datasetEvent);
+    ...
+}
+```
+With the implementation:
+```Cpp
+void ExamplePlugin::init()
+{
+    // Register for dataset events from all point data, providing the callback function 'onDatasetEvent'
+    _eventListener.registerDataEvent(std::bind(&ExamplePlugin::onDatasetEvent, this, std::placeholders::_1));
+}
+
+void onDatasetEvent(mv::DatasetEvent* datasetEvent)
+{
+    if (dataEvent->getType() == EventType::DatasetDataChanged)
+    {
+         // Handle data changed event
+    }
+}
+```
 
 ### Registering for data events by data type
-Every [plugin class](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin#setting-up-the-plugin) has access to a member variable called `_eventListener` which is defined in its base class. This [EventListener]() can be used to register for dataset events from a particular type of data (such as point data).
+The [EventListener]() can also be used to register for dataset events from a particular type of data (such as point data).
 
 An example header of a view plugin is shown below with the callback function in which events are received:
 ```Cpp
