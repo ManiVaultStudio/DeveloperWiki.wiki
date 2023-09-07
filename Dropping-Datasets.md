@@ -57,9 +57,11 @@ class ExampleViewPlugin: public ViewPlugin
         _dropWidget->initialize([this](const QMimeData* mimeData) -> DropWidget::DropRegions {
             const auto datasetsMimeData = dynamic_cast<const DatasetsMimeData*>(mimeData);
 
+            // Test if the drag & drop mime data is valid
             if (datasetsMimeData == nullptr)
                 return dropRegions;
 
+            // Test whether the drag & drop mime data contains at least one dataset
             if (datasetsMimeData->getDatasets().count() > 1)
                     return dropRegions;
 
