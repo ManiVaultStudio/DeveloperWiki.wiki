@@ -15,7 +15,7 @@
 # Building plugins
 [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 
-[Dropping datasets on the plugin]
+[Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 
 # Additional Topics
 [FAQ](https://github.com/ManiVaultStudio/PublicWiki/wiki/FAQ)
