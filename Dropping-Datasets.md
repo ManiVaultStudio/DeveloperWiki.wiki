@@ -26,7 +26,7 @@ A rough minimal example of how to allow your plugin to accept dropped datasets i
 
 using namespace mv;
 
-class ExamplePlugin : public ViewPlugin
+class ExampleViewPlugin: public ViewPlugin
     Q_OBJECT
 {
     ExampleViewPlugin(const PluginFactory* factory) :
