@@ -1,7 +1,5 @@
 # Receiving dataset events
-Events about datasets can be received by registering either for being notified about particular dataset events or about every event that happens.
-
-
+Events about datasets can be received by registering in either of the following three ways:
 
 * [Register for a specific data event on a specific dataset](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events/_edit#registering-for-data-events-on-a-specific-dataset)
 * [Register for all data events](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-for-all-data-events)
