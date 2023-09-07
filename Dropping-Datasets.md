@@ -2,6 +2,19 @@
 The easiest way to allow users to deal with datasets in your plugin is to allow them to drag and drop a dataset onto the plugin widget.
 The ManiVault library provides a DropWidget class to make this process easier. In order to add it into your custom plugin, add the DropWidget as a class member.
 
+The DropWidget can be instantiated with the QWidget derivative that the user should drop their dataset on.
+```Cpp
+    _dropWidget = new DropWidget(_someWidget);
+```
+
+The DropWidget can then be initialized with a lambda function that returns a number of DropRegions which allow the user to drop their datasets for different purposes.
+```Cpp
+    _dropWidget->initialize([this](const QMimeData* mimeData) -> DropWidget::DropRegions {
+        DropWidget::DropRegions dropRegions;
+        return dropRegions;
+    });
+```
+
 A rough example of how to allow your plugin to accept dropped datasets is given below. For a more full working example, see the [ExampleViewPlugin](https://github.com/ManiVaultStudio/ExamplePlugins/blob/master/ExampleView/src/ExampleViewPlugin.cpp).
 ```Cpp
 #include <ViewPlugin.h>
