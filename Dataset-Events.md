@@ -1,7 +1,3 @@
-# Dataset Creation
-
-# Dataset Removal
-
 # Receiving dataset events
 Events about datasets can be received by registering either for being notified about particular dataset events or about every event that happens.
 
