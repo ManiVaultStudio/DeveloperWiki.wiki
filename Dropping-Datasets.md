@@ -15,7 +15,7 @@ _dropWidget->initialize([this](const QMimeData* mimeData) -> DropWidget::DropReg
 });
 ```
 
-A rough example of how to allow your plugin to accept dropped datasets is given below. For a more full working example, see the [ExampleViewPlugin](https://github.com/ManiVaultStudio/ExamplePlugins/blob/master/ExampleView/src/ExampleViewPlugin.cpp).
+A rough minimal example of how to allow your plugin to accept dropped datasets is given below. For a more full working example, see the [ExampleViewPlugin](https://github.com/ManiVaultStudio/ExamplePlugins/blob/master/ExampleView/src/ExampleViewPlugin.cpp).
 ```Cpp
 #include <ViewPlugin.h>
 #include <widgets/DropWidget.h>
