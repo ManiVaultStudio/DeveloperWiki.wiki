@@ -1,6 +1,25 @@
-The HDPS core facilitates communication between plugins through the means of events. Any class written in projects that link the HDPS public library will be able to subscribe to these events, as long as they have access to the `CoreInterface` provided to every plugin instance.
+The ManiVault core facilitates communication between plugins through the means of events. Any class written in projects that link the ManiVault public library will be able to subscribe to these events.
 
-By default, classes that inherit from any of the HDPS plugin classes (ViewPlugin, AnalysisPlugin, etc.) have access to this `CoreInterface` through the `_core` variable. In addition, these classes already extend the `EventListener` class that allows subscribing to specific events.
+Events in ManiVault are handled by an EventManager in the core. From your plugin class, you can interact with this EventManager through the function `events()`. It provides the following events:
+
+Event Type | Description | Function call
+:-------------------------:|:-------------------------:|:-------------------------:
+Dataset Added | Notify the system that a new dataset has been added | `notifyDatasetAdded(dataset)`
+Dataset About To Be Removed | Notify the system that a dataset is about to be removed | `notifyDatasetAboutToBeRemoved(dataset)`
+Dataset Removed | Notify the system that a dataset has been removed | `notifyDatasetRemoved(datasetGuid, dataType)`
+ | | 
+ | | 
+Dataset Data Changed | Notify the system that the data contained in a dataset has changed | `notifyDatasetDataChanged(dataset)`
+Dataset Dimensions Changed | Notify the system that the dimensions of a dataset have changed | `notifyDatasetDataDimensionsChanged(dataset)`
+Dataset Selection Changed | Notify the system that the selection of a dataset has changed | `notifyDatasetDataSelectionChanged(dataset, ignoreDatasets)`
+ | | 
+ | | 
+Dataset Locked | Notify the system that a new dataset has been added | `notifyDatasetLocked(dataset)`
+Dataset Unlocked | Notify the system that a new dataset has been added | `notifyDatasetUnlocked(dataset)`
+ | | 
+ | | 
+Register Event Listener | Notify the system that a new dataset has been added | `registerEventListener(eventListener)`
+Unregister Event Listener | Notify the system that a new dataset has been added | `unregisterEventListener(eventListener)`
 
 ### Subscribing to events
 Any class that extends itself from the `EventListener` class can register for a variety of events using the `registerDataEvent` or `registerDataEventByType` functions. The general syntax of these functions is as follows:
@@ -101,16 +120,3 @@ void ExampleViewPlugin::onDataEvent(hdps::DataEvent* dataEvent)
     }
 }
 ```
-
-### Event types
-[Stub..]
-* DataAdded
-* DataChanged
-* DataAboutToBeRemoved
-* DataRemoved
-* DataSelectionChanged
-* DataGuiNameChanged
-* DataChildAdded
-* DataChildRemoved
-* DataLocked
-* DataUnlocked
