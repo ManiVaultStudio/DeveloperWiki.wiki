@@ -63,8 +63,8 @@ class ExamplePlugin : public ViewPlugin
         });
     }
 
-    DropWidget*            _dropWidget;        // Widget for drag and drop behavior
-    hdps::Dataset<Points>  _currentDataset;    // Where we store the dropped dataset
+    DropWidget*            _dropWidget;                // Widget for drag and drop behavior
+    hdps::Dataset<Points>  _currentDataset;            // Where we store the dropped dataset
     QLabel*                _currentDatasetNameLabel;   // Some widget on which the dataset must be dropped
 }
 ```
