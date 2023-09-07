@@ -7,7 +7,7 @@ Events about datasets can be received by registering either for being notified a
 * [Register for all data events](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-for-all-data-events)
 * [Register for data events by data type](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events/_edit#registering-for-data-events-on-a-specific-dataset)
 
-### Registering for data events on a specific dataset
+## Registering for data events on a specific dataset
 The easiest way to listen for events regarding a specific dataset is to connect to the signals emitted by this dataset. Datasets can emit the following signals:
 
 Signal Type | Description | Signature
@@ -32,7 +32,7 @@ pointDataset = core()->requestDataset(datasetGuid);
 connect(&pointDataset, &Dataset<Points>::dataChanged, this, &ExamplePlugin::onDataChange);
 ```
 
-### Registering for all data events
+## Registering for all data events
 Every [plugin class](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin#setting-up-the-plugin) has access to a member variable called `_eventListener` which is defined in its base class. This [EventListener]() can be used to register for any dataset events.
 
 An example header of a view plugin is shown below with the callback function in which events are received:
@@ -63,7 +63,7 @@ void onDatasetEvent(mv::DatasetEvent* datasetEvent)
 }
 ```
 
-### Registering for data events by data type
+## Registering for data events by data type
 The [EventListener]() can also be used to register for dataset events from a particular type of data (such as point data).
 
 An example header of a view plugin is shown below with the callback function in which events are received:
