@@ -3,7 +3,7 @@
 # Tutorial
 [Installing ManiVault]()
 
-[Getting started]()
+[Getting started](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Started)
 
 # Core interaction
 [Event handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling)
