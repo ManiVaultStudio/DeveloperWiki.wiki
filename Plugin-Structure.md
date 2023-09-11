@@ -1,1 +1,3 @@
-The 
+# Plugin class
+
+# Plugin factory
