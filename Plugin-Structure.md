@@ -10,13 +10,13 @@ public:
      * Constructor
      * @param factory Pointer to the plugin factory
      */
-    ExampleViewPlugin(const PluginFactory* factory);
+    ExampleViewPlugin(const PluginFactory* factory) { }
 
     /** Destructor */
     ~ExampleViewPlugin() override = default;
     
     /** This function is called by the core after the view plugin has been created */
-    void init() override {}
+    void init() override { }
 };
 ```
 
