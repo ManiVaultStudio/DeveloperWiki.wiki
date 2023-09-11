@@ -5,6 +5,8 @@
 
 [Getting started](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Started)
 
+[Working with projects](https://github.com/ManiVaultStudio/PublicWiki/wiki/Projects)
+
 # Core interaction
 [Event handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling)
 
