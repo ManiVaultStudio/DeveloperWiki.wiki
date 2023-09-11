@@ -15,7 +15,7 @@
 [Dataset Creation](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Creation)
 
 # Building plugins
-[Plugin structure](https://github.com/ManiVaultStudio/PublicWiki/wiki/Plugin-Class)
+[Plugin structure](https://github.com/ManiVaultStudio/PublicWiki/wiki/Plugin-Structure)
 
 [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 
