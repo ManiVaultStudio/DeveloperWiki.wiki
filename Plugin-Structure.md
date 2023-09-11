@@ -20,4 +20,9 @@ public:
 };
 ```
 
+At minimum the plugin class consists of:
+* A constructor, responsible for initializing the plugin members
+* A destructor, responsible for correctly cleaning up data if the plugin is closed by the user
+* An init() function, responsible for initializing the plugin after it has been added to the system
+
 # Plugin factory
