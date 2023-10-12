@@ -1,7 +1,7 @@
 [Home]()
 
 # Tutorial
-[Installing ManiVault](https://github.com/ManiVaultStudio/PublicWiki/wiki/Installing-ManiVault)
+[Building ManiVault](https://github.com/ManiVaultStudio/PublicWiki/wiki/Building-ManiVault)
 
 [Getting started](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Started)
 
