@@ -8,4 +8,4 @@ During the configuration of ManiVault in CMake, if it asks you to provide a Qt6_
 
 ![image](https://github.com/ManiVaultStudio/PublicWiki/assets/2978176/64331fad-a2e6-40e9-aa83-90fda0be85f4)
 
-For the value, please navigate to your Qt installation directory and select the folders similar to the image. Your folder names may differ from the image.
+For the value, please navigate to your Qt installation directory and select the folders similar to the image. Your folder names may differ from the image. Then press `Ok` and reconfigure. It should then be able to find the relevant Qt paths.
