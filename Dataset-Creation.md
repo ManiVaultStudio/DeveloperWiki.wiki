@@ -26,6 +26,12 @@ for (int i = 0; i < numPoints * numDimensions; i++)
 points->setData(exampleData.data(), numPoints, numDimensions);
 ```
 
+The `setData` function expects the data as a flat array in row-major order. The following matrix would therefore have to be fed in as [5, 2, 3, 1].
+```
+[5 2]
+[3 1]
+```
+
 ### Notifying the system of the dataset
 In order for other plugins to get notified of that a new dataset has been added we need to send out a `notifyDatasetAdded` event.
 
