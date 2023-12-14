@@ -29,7 +29,7 @@ If you wish to create a custom plug-in, see [**Writing your first Plug-in**](htt
 Contributions to the project are welcomed. A list of current issues can be found in the [GitHub Issues](https://github.com/ManiVaultStudio/core/issues) of the core, and in the respective plug-ins. Contributions made to these repositories should be done by [Pull Request](https://github.com/ManiVaultStudio/core/pulls).
 
 ## Research
-The ManiVault Studio system is described in the paper **ManiVault: A Flexible and Extensible Visual Analytics Framework for High-Dimensional Data**, [arXiv](https://arxiv.org/abs/2308.01751) (tbp at IEEE VIS 2023).
+The ManiVault Studio system is described in the paper **ManiVault: A Flexible and Extensible Visual Analytics Framework for High-Dimensional Data**, IEEE Transactions on Visualization and Computer Graphics (Proceedings of IEEE VIS 2023), 30(2), 2024, DOI: [10.1109/TVCG.2023.3326582](https://doi.org/10.1109/TVCG.2023.3326582), arXiv: [2308.01751](https://arxiv.org/abs/2308.01751). 
 
 It is the result of a collaboration between the **Division of Image Processing at Leiden University Medical Center** and the **Computer Graphics & Visualization Group at TU Delft**.
 
