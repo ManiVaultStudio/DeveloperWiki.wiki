@@ -22,7 +22,7 @@
 [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 
 # Data Hierarchy Interaction
-[Getting Children Datasets](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Children-Datasets)
+[Getting Child Datasets](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Children-Datasets)
 
 # Additional Topics
 [FAQ](https://github.com/ManiVaultStudio/PublicWiki/wiki/FAQ)
