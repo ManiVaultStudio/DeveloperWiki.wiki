@@ -3,7 +3,7 @@ Global events are used in ManiVault to inform plugins about dataset related chan
 Events about datasets can be received by registering in either of the following three ways:
 * [Register for a specific data event on a specific dataset](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-data-events-on-a-specific-dataset)
 * [Register for all data events](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-all-data-events)
-* [Register for data events by data type](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-data-events-on-a-specific-dataset)
+* [Register for data events by data type](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#registering-data-events-by-data-type)
 
 ## Registering data events on a specific dataset
 The easiest way to listen for events regarding a specific dataset is to connect to the signals emitted by this dataset. A list of all signals a dataset can emit can be found [below](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#event-and-signal-overview).
