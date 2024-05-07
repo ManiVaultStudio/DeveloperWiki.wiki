@@ -57,6 +57,7 @@ std::vector<std::uint32_t> selectionIndices = {0, 1};
 dataset->setSelectionIndices(selectionIndices);
 events().notifyDatasetDataSelectionChanged(dataset);
 
+// equivalent but leaving selectionIndices empty
 auto selection = dataset->getSelection<Points>();
 selection->indices = std::move(selectionIndices);
 events().notifyDatasetDataSelectionChanged(dataset);
