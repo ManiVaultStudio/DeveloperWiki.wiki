@@ -17,7 +17,7 @@ pointDataset = core()->requestDataset(datasetGuid);
 // Listen to changes in the data of dataset 'pointDataset', when its data changes, call onDataChange().
 connect(&pointDataset, &Dataset<Points>::dataChanged, this, &ExamplePlugin::onDataChange);
 ```
-A list of all signals a dataset can emit can be found [below](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Events#event-and-signal-overview).
+A list of all signals a dataset can emit can be found [below](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling-(communication-between-plugins)#event-and-signal-overview).
 
 ## Registering data event for any dataset
 Every [plugin class](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin#setting-up-the-plugin) has access to a member variable called `_eventListener` which is defined in its base class. This [EventListener](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/event/EventListener.h) can be used to register for any dataset events.
