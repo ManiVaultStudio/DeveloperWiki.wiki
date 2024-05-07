@@ -1,4 +1,4 @@
-In ManiVault, all data that is available to plugins is managed by the `mv::data()` manager. Using it we make data set available from our plugin for other to use.
+In ManiVault, all data that is available to plugins is managed by the `mv::data()` manager. It helps us to make data sets from our plugin available for other to use.
 
 When operating on data sets in a plugin, we need to notify other plugins about these changes. 
 
