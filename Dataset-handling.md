@@ -22,7 +22,7 @@ mv::Dataset<Points> datasetDerived = mv::data().createSubsetFromSelection<Points
 The notification of a newly added data set may be delayed, see [the full function signature](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/private/DataManager.h) for more details.
 
 ### Adding data to the dataset
-We can then add data to the dataset by using the 'setData(Data, Number of Points, Number of Dimensions)` function.
+We can then add data to the dataset by using the `setData(Data, Number of Points, Number of Dimensions)` function.
 
 For our points data, we can generate some 1000 random points, each with two dimensions and set that example data in the dataset:
 ```Cpp
