@@ -2,10 +2,10 @@ ManiVault facilitates communication between plugins (which do not need to know o
 These events are mainly used to inform plugins about dataset related changes.
 
 Plugins may listen to data changes by registering:
-* [a specific data event regarding a specific dataset](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins#registering-data-events-on-a-specific-dataset)
+* [a specific data event regarding a specific dataset](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling-(communication-between-plugins)#registering-data-events-on-a-specific-dataset)
 * events for any data set...
-  * [of any data type](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins#registering-all-data-events)
-  * [of a specified data type only](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins#registering-data-events-by-data-type)
+  * [of any data type](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling-(communication-between-plugins)#registering-all-data-events)
+  * [of a specified data type only](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling-(communication-between-plugins)#registering-data-events-by-data-type)
 
 ## Registering data events on a specific dataset
 Changes to datasets are made public via signals. A plugin may listen to these signals and react to them:
