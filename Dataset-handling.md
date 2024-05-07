@@ -76,11 +76,10 @@ dataset->setData(std::move(samples), numPoints, numDimensions);
 // Access all data set elements individually
 dataset->visitFromBeginToEnd([](auto begin, auto end)
 {
-	std::cout <<"Values: ";
-	for(auto it = begin; it != end; it++)
-		std::cout << *it << " ";
-	std::cout << std::endl;
-
+    std::cout <<"Values: ";
+    for(auto it = begin; it != end; it++)
+        std::cout << *it << " ";
+    std::cout << std::endl;
 });
 // Values: 0.5, 2, 6, 7.25, 1, 4, 12, 14.5
 
@@ -88,7 +87,7 @@ std::vector<float> transformedDataA;
 values.resize(dataset.getNumPoints() * dataset.getNumPoints());
 dataset->visitFromBeginToEnd([&newValues](auto begin, auto end)
 {
-	std::transform(samples.begin(), samples.end(), samples.begin(), [](float num) {
+    std::transform(samples.begin(), samples.end(), samples.begin(), [](float num) {
         return std::sqrt(num);
     });
 });
@@ -96,14 +95,14 @@ dataset->visitFromBeginToEnd([&newValues](auto begin, auto end)
 
 // return an object after visiting
 auto transformedDataB = dataset->visitFromBeginToEnd<std::vector<float>>([dataset](auto begin, auto end) {
-	std::vector<float> newValues;
+    std::vector<float> newValues;
 
-	values.resize(dataset.getNumPoints() * dataset.getNumPoints());
-		std::transform(begin, end, std::back_inserter(newValues), [](float num) {
+    values.resize(dataset.getNumPoints() * dataset.getNumPoints());
+    std::transform(begin, end, std::back_inserter(newValues), [](float num) {
         return std::sqrt(num);
     });
 
-	return newValues;
+    return newValues;
 });
 
 // const overload: constVisitFromBeginToEnd
@@ -118,22 +117,22 @@ dataset->setData(std::move(samples), 2, 4);
 // Access data set elements individually or point-wise 
 dataset->visitData([dataset](auto pointData) {
 
-	// iterate over all points
-	std::cout <<"All values: " << std::endl;;
-	for (const auto& point : pointData) {
-		for (const auto& dimVal : point)
-			std::cout << dimVal << " ";
-		std::cout << std::endl;
-	}
-	std::cout << std::endl;
+    // iterate over all points
+    std::cout <<"All values: " << std::endl;;
+    for (const auto& point : pointData) {
+        for (const auto& dimVal : point)
+            std::cout << dimVal << " ";
+        std::cout << std::endl;
+    }
+    std::cout << std::endl;
 
-	std::uint32_t dimIndex = 2;
-	// iterate over all point indices
-	std::cout <<"Values of dimension 2: " << std::endl;;
-	for (std::uint32_t pointIndex = 0; pointIndex < dataset->getNumPoints(); pointIndex++) {
-		std::cout << pointData[pointIndex][dimIndex] << " ";
-	}
-	std::cout << std::endl;
+    std::uint32_t dimIndex = 2;
+    // iterate over all point indices
+    std::cout <<"Values of dimension 2: " << std::endl;;
+    for (std::uint32_t pointIndex = 0; pointIndex < dataset->getNumPoints(); pointIndex++) {
+        std::cout << pointData[pointIndex][dimIndex] << " ";
+    }
+    std::cout << std::endl;
 });
 // All values:
 // 0.5, 2, 6, 7.25,
@@ -164,23 +163,23 @@ newOutput->setData(std::move(samplesDerived), 4, 1);
 
 // access sourceDataset and not currentDataset
 points->visitSourceData([](auto pointData) {
-	std::cout <<"Values: ";
-	for (const auto& point : pointData) {
-		for (const auto& val : point)
-			std::cout << val << ", ";
-	}
-	std::cout << std::endl;
+    std::cout <<"Values: ";
+    for (const auto& point : pointData) {
+        for (const auto& val : point)
+            std::cout << val << ", ";
+    }
+    std::cout << std::endl;
 });
 // Values: 0.5, 2, 6, 7.25,
 
 // access currentDataset
 points->visitData([](auto pointData) {
-	std::cout <<"Values: ";
-	for (const auto& point : pointData) {
-		for (const auto& val : point)
-			std::cout << val << ", ";
-	}
-	std::cout << std::endl;
+    std::cout <<"Values: ";
+    for (const auto& point : pointData) {
+        for (const auto& val : point)
+            std::cout << val << ", ";
+    }
+    std::cout << std::endl;
 });
 // Values: 1, 4, 12, 14.5,
 ```
