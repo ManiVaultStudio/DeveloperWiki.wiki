@@ -8,7 +8,7 @@
 [Working with projects](https://github.com/ManiVaultStudio/PublicWiki/wiki/Projects)
 
 # Core interaction
-[Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins#registering-data-events-on-a-specific-dataset)
+[Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins)
 
 [Dataset Creation](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Creation)
 
