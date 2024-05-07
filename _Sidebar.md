@@ -10,7 +10,7 @@
 # Core interaction
 [Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins)
 
-[Dataset Creation](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-Creation)
+[Dataset Handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling)
 
 # Building plugins
 [Plugin structure](https://github.com/ManiVaultStudio/PublicWiki/wiki/Plugin-Structure)
