@@ -11,6 +11,8 @@
 [Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins)
 
 [Dataset Handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling)
+  - [Dataset operations](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling#general-dataset-operations)
+  - [Point data](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling#point-data)
 
 # Building plugins
 [Plugin structure](https://github.com/ManiVaultStudio/PublicWiki/wiki/Plugin-Structure)
