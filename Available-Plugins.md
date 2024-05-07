@@ -4,9 +4,9 @@
 | ------------- |:----:|:-------------:|:-------------:|
 | Scatterplot   | View | :heavy_check_mark: | :heavy_check_mark: |
 | ImageViewer   | View | :heavy_check_mark: | :heavy_check_mark: |
-| HeatMap       | View | :x: | :x: |
+| HeatMap       | View | :heavy_check_mark:  | :heavy_check_mark:  |
 | t-SNE Analysis      | Analysis | :heavy_check_mark: | :heavy_check_mark: |
-| MeanShiftClustering | Analysis | :x: | :x: |
+| MeanShiftClustering | Analysis | :heavy_check_mark:  | :heavy_check_mark:  |
 | SPADE Analysis      | Analysis | :x: | :x: |
 | FIt-SNE Anylysis    | Analysis | :x: | :x: |
 | Binary Loader   | Loader | :heavy_check_mark: | :heavy_check_mark: |
