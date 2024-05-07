@@ -3,7 +3,7 @@
 [Building ManiVault](https://github.com/ManiVaultStudio/PublicWiki/wiki/Building-ManiVault-Studio)
 
 # Core interaction
-[Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins)
+[Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling-(communication-between-plugins))
 
 [Dataset Handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling)
   - [Dataset operations](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling#general-dataset-operations)
