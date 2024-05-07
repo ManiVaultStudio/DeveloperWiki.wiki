@@ -87,7 +87,7 @@ std::vector<float> transformedDataA;
 values.resize(dataset.getNumPoints() * dataset.getNumPoints());
 dataset->visitFromBeginToEnd([&newValues](auto begin, auto end)
 {
-    std::transform(samples.begin(), samples.end(), samples.begin(), [](float num) {
+    std::transform(begin, end, samples.begin(), [](float num) {
         return std::sqrt(num);
     });
 });
