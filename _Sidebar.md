@@ -1,11 +1,6 @@
-[Home]()
+[Home](https://github.com/ManiVaultStudio/PublicWiki/wiki)
 
-# Tutorial
 [Building ManiVault](https://github.com/ManiVaultStudio/PublicWiki/wiki/Building-ManiVault-Studio)
-
-[Getting started](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Started)
-
-[Working with projects](https://github.com/ManiVaultStudio/PublicWiki/wiki/Projects)
 
 # Core interaction
 [Event Handling: Communication between plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Event-Handling:-Communication-between-plugins)
