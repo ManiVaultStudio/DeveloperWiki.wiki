@@ -1,4 +1,3 @@
-# Available Plugins
 
 | Plugin        | Type | Active        | Up-to-date  |
 | ------------- |:----:|:-------------:|:-------------:|
