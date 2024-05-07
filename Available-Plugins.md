@@ -24,7 +24,7 @@
 | Example Loader  | Loader | :heavy_check_mark: | :heavy_check_mark: |
 | Example Data | Data | :heavy_check_mark: | :heavy_check_mark: |
 
-## Core plugins
+## Core data types
 | Plugin        | Type | Active        | Up-to-date  |
 | ------------- |:----:|:-------------:|:-------------:|
 | Point Data   | Data | :heavy_check_mark: | :heavy_check_mark: |
