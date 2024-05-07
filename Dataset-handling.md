@@ -163,7 +163,7 @@ std::vector<float> samplesDerived = {1, 4, 12, 14.5};
 newOutput->setData(std::move(samplesDerived), 4, 1);
 
 // access sourceDataset and not currentDataset
-points->visitSourceData([](auto pointData) {
+currentDataset->visitSourceData([](auto pointData) {
     std::cout <<"Values: ";
     for (const auto& point : pointData) {
         for (const auto& val : point)
@@ -174,7 +174,7 @@ points->visitSourceData([](auto pointData) {
 // Values: 0.5, 2, 6, 7.25,
 
 // access currentDataset
-points->visitData([](auto pointData) {
+currentDataset->visitData([](auto pointData) {
     std::cout <<"Values: ";
     for (const auto& point : pointData) {
         for (const auto& val : point)
