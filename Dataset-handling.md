@@ -50,7 +50,7 @@ The `setData` function expects the data as a flat array in row-major order. The 
 [3 1]
 ```
 
-### Changing data selections:
+### Changing data selections
 When defining a new selection, we need to trigger the `EventType::DatasetDataSelectionChanged` event or `Dataset<DatasetImpl>::dataSelectionChanged` signal manually:
 ```cpp
 std::vector<std::uint32_t> selectionIndices = {0, 1};
