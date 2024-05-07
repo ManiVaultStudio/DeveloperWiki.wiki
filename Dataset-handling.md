@@ -144,6 +144,7 @@ dataset->visitData([dataset](auto pointData) {
 Assign new data and convert it automatically to the internal Dataset type with `convertData`:
 ```cpp
 std::vector<int> samples = {0, 2, 6, 7, 1, 4, 12, 14};
+// Updates the internal dataset data type to int
 dataset->setData(std::move(samples), 2, 4);
 mv::Dataset<Points> dataset;
 std::vector<float> newValues = {1.1, 2.4, 6.9, 7.5, 1.2, 7.4, 12.2, 12.5};
