@@ -12,9 +12,9 @@
 | Binary Loader   | Loader | :heavy_check_mark: | :heavy_check_mark: |
 | Image Loader    | Loader | :heavy_check_mark: | :heavy_check_mark: |
 | CSV Loader      | Loader | :heavy_check_mark: | :heavy_check_mark: |
-| FCS Loader      | Loader | :heavy_check_mark: | :heavy_check_mark: |
+| FCS Loader      | Loader | :x: | :x: |
 | HDF5 Loader     | Loader | :heavy_check_mark: | :heavy_check_mark: |
-| MTG-Meta Loader | Loader | :heavy_check_mark: | :heavy_check_mark: |
+| MTG-Meta Loader | Loader | :x: | :x: |
 
 ## Example plugins
 | Plugin        | Type | Active        | Up-to-date  |
