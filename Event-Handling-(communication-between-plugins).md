@@ -10,9 +10,8 @@ Plugins may listen to data changes by registering:
 ## Registering data events on a specific dataset
 Changes to datasets are made public via signals. A plugin may listen to these signals and react to them:
 ```Cpp
-// Request a dataset with given GUID from the core and store it
-Dataset<Points> pointDataset;
-pointDataset = mv::data().getDataset(datasetGuid); 
+// Request a dataset with given GUID from the core
+Dataset<Points> pointDataset = mv::data().getDataset(datasetGuid); 
 
 // Listen to changes in the data of dataset 'pointDataset', when its data changes, call onDataChange().
 connect(&pointDataset, &Dataset<Points>::dataChanged, this, &ExamplePlugin::onDataChange);
