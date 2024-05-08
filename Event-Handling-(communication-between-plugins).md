@@ -12,7 +12,7 @@ Changes to datasets are made public via signals. A plugin may listen to these si
 ```Cpp
 // Request a dataset with given GUID from the core and store it
 Dataset<Points> pointDataset;
-pointDataset = core()->requestDataset(datasetGuid); 
+pointDataset = mv::data().getDataset(datasetGuid); 
 
 // Listen to changes in the data of dataset 'pointDataset', when its data changes, call onDataChange().
 connect(&pointDataset, &Dataset<Points>::dataChanged, this, &ExamplePlugin::onDataChange);
