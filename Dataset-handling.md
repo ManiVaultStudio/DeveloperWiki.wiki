@@ -8,7 +8,7 @@ Datasets can be added to the core by using the `mv::data().createDataset<Dataset
 
 For example, to create a Points type dataset:
 ```Cpp
-auto points = _core->createDataset<Points>("Points", "Dataset Name");
+auto points =  mv::data().createDataset<Points>("Points", "Dataset Name");
 ```
 The signal `events().notifyDatasetAdded(dataset)` is emitted automatically and will trigger an `EventType::DatasetAdded` event.
 
