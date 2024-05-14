@@ -1,18 +1,20 @@
-> This tutorial is about building ManiVault Studio from code. If you are interested in installing the software using the installer, please refer to [Installing ManiVault](https://www.manivault.studio/tutorials/installing-manivault/).
+> This pages describes how to build ManiVault from source. If you want to simply download and install the application, you can find an installer [here](https://github.com/ManiVaultStudio/Releases/releases).
 
 You can download ManiVault's source code from the repository on GitHub in any way you like, but the simplest is:
 
-`git clone --recurse-submodule git@github.com:ManiVaultStudio/core.git`
+`git clone git@github.com:ManiVaultStudio/core.git`
 
 ## Dependencies
-Be sure to install all dependencies before building ManiVault:
-* Git (https://git-scm.com/)
-* CMake 3.17+ (https://cmake.org/)
-* Qt 6.3.1+ (https://www.qt.io/download), additional libraries: Qt WebEngine, Qt WebChannel, Qt Positioning and the Qt5 Compatibility Module
-* A C++17 compatible compiler
-    * For Windows: Visual Studio 2019 or 2022 (https://visualstudio.microsoft.com/downloads/)
-    * For Mac: Xcode 12.4 with Apple Clang 12 or newer
-    * For Linux: gcc 10 or newer
+ManiVault uses [git](https://git-scm.com) and [CMake](https://cmake.org) for version control and as a meta-build system respectively.
+
+The main build dependency that you need to set up is [Qt 6.3.1+](https://www.qt.io/download) with the additional libraries Qt WebEngine, Qt WebChannel, Qt Positioning and the Qt5 Compatibility Module.
+
+ManiVault is written in C++17 and requires a compatible compiler:
+* For Windows: [Visual Studio](https://visualstudio.microsoft.com/downloads) 2019 or 2022
+* For Mac: Xcode 12.4 with Apple Clang 12 or newer
+* For Linux: gcc 10 or newer
+
+Several build-dependencies are downloaded during the CMake configuration and include: [zlib](https://github.com/madler/zlib), [QuaZip](https://github.com/stachenov/quazip), [Qt-Advanced-Docking-System](https://github.com/githubuser0xFFFF/Qt-Advanced-Docking-System) and [biovault_bfloat16](https://github.com/biovault/biovault_bfloat16). These are automatically set up and installed when compiling ManiVault.
 
 ### Windows-specific
 To fully set up Qt:
@@ -45,6 +47,8 @@ ManiVault uses CMake as it's build system. You'll need to set the variable `MV_I
 5. Press `Configure` and select the generator for your IDE of choice with the platform of `x64`. Press Finish to configure the project.
 6. A lot of red paths should now appear. Check that the ones pointing to Qt directories seem correct and then press `Generate` to generate the solution for your given IDE.
 7. Press `Open Project` to launch the IDE and the project.
+
+> During step (4) you can define a `ZLIB_ROOT` variable pointing to a custom Zlib installation
 
 ## Compilation
 This depends on your IDE and compiler of choice. Here we give some exemplary setup instructions.
