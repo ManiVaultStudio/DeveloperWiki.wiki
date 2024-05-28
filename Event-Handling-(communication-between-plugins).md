@@ -75,7 +75,7 @@ void ExamplePlugin::init()
         const auto& dataset = dataEvent->getDataset();
 			
         if(dataset->getDataType() != mv::PointType)
-            return
+            return;
 
         switch (dataEvent->getType()) {
             case EventType::DatasetDataChanged:            [[fallthrough]];
