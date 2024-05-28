@@ -74,7 +74,7 @@ void ExamplePlugin::init()
     _eventListener.registerDataEvent([this](DatasetEvent* dataEvent) {
         const auto& dataset = dataEvent->getDataset();
 			
-        if(dataset->getDataType() != mv::PointType)
+        if(dataset->getDataType() != PointType)
             return;
 
         switch (dataEvent->getType()) {
