@@ -25,12 +25,7 @@ To fully set up Qt:
 Tried on Ubuntu 23.04 using gcc 12.2.0 and CMake 3.26.4. 
 Install build dependencies (building infrastructure, Qt packages, zlib):
 ```bash
-sudo apt install build-essential cmake libgl1-mesa-dev qt6-base-dev qt6-base-private-dev qt6-webengine-dev qt6-5compat-dev zlib1g libxkbcommon-dev libtbb-dev
-```
-
-There are additional dependencies for running:
-```bash
-sudo apt install qt6-wayland qt6-svg-dev 
+sudo apt install build-essential cmake qt6-base-dev qt6-base-private-dev qt6-webengine-dev qt6-wayland qt6-svg-dev qt6-5compat-dev zlib1g libgl1-mesa-dev  libxkbcommon-dev libtbb-dev libxcursor-dev libxcomposite-dev libxi-dev libnss3-dev libnspr4-dev libfreetype6-dev libfontconfig1-dev libxtst-dev libasound2-dev libdbus-1-dev
 ```
 
 ## Project configuration
