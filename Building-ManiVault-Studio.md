@@ -7,7 +7,7 @@ You can download ManiVault's source code from the repository on GitHub in any wa
 ## Dependencies
 ManiVault uses [git](https://git-scm.com) and [CMake](https://cmake.org) for version control and as a meta-build system respectively.
 
-The main build dependency that you need to set up is [Qt 6.3.1+](https://www.qt.io/download) with the additional libraries Qt WebEngine, Qt WebChannel, Qt Positioning and the Qt5 Compatibility Module.
+The main build dependency that you need to set up is [Qt 6.3.2+](https://www.qt.io/download) with the additional libraries Qt WebEngine, Qt WebChannel, Qt Positioning and the Qt5 Compatibility Module<sup>[1](#Qt5CompatibilityModule)</sup>. ManiVault plugins might make use of other additional libraries as well, e.g. the [image loader plugin](https://github.com/ManiVaultStudio/Imageloaderplugin) uses the Qt Imaging Formats library.
 
 ManiVault is written in C++17 and requires a compatible compiler:
 * For Windows: [Visual Studio](https://visualstudio.microsoft.com/downloads) 2019 or 2022
@@ -74,3 +74,5 @@ mv ui_MainWindow.h ../Build/
 ```
 - ManiVaultStudio might not run properly on integrated/old graphics hardware (in some cases the application crashes). The solution is to run on high-performance (recent) graphics hardware. The link below demontrates how to do this:
 https://pureinfotech.com/set-gpu-app-windows-10/
+
+<a name="Qt5CompatibilityModule">1</a>: especially check for Qt5 Compatibility Module to be available, if not, Quazip won't be available to CMake. Qt5 Compatibility Module is apparently not part of every Qt distribution (e.g., it is not available in the binary distribution of Qt 6.5.2 through the Qt installer)
