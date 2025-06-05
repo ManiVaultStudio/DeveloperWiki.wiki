@@ -26,7 +26,9 @@ At minimum the plugin class consists of:
 * An init() function, responsible for initializing the plugin after it has been added to the system
 
 # Plugin factory
+Factories create plugin and are used for setting up meta data, like names, supported data types, icons, links to README and documentation.
 
+A bare-bone example looks like this:
 ```cpp
 class ExampleViewPluginFactory : public ViewPluginFactory
 {
