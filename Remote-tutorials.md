@@ -86,7 +86,7 @@ When everything is set up:
 ## Caveats & Notes
 All downloadable files (**tutorials JSON** file and the project **.mv** files) must be a direct download link: The **URLs** must point directly to the raw file. Avoid links that:
 - Require user login.
-- Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages).
+- Redirect to a download confirmation page (e.g., **Google Drive**, **Dropbox UI** pages).
 - Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
 - Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
 - Latency or failure fallback: If a tutorial and/or its associated project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
