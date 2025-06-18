@@ -18,6 +18,17 @@ If you plan to accompany tutorials with example projects, you must place one or 
 ### 2. Create a Tutorials JSON File  
 The plugin developer must create a **JSON** file describing the tutorials they want to expose to **ManiVault Studio** users. This file must conform to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json). Each tutorial entry in the JSON can include information about the tutorial and optionally a project download link.
 
+Each entry describes one project and should include:
+- `Title`, the tutorial title.
+- `Url`, link to optional project file.
+- `Summary`, tutorial description (HTML allowed).
+- `FullPost`, the tutorial **HTML** content.
+- `RequiredPlugins` list (if any plugin is not available on the user end, the tutorial project will not be able to load, see the [Caveats and notes](#Caveats--Notes) section for more info).
+- `Tags`, additional tags.
+- `Date`, the date the tutorial was published.
+- `minimum-version-major`, the major part of the minimum `ManiVault Studio` version.
+- `minimum-version-minor`, the minor part of the minimum `ManiVault Studio` version.
+
 For example:
 ```json
 [
