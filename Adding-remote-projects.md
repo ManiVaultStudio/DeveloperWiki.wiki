@@ -69,7 +69,7 @@ mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plu
 | 2    | Create a **JSON** metadata file conforming to the [projects](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json) schema                    |
 | 3    | Host the **JSON** file online                                                       |
 | 4    | Register the **JSON** file in your plugin via `mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plugin_projects.json")` |
-| 5    | Users will see the project on the start page and can click to download + open   |
+| 5    | Users will see the project(s) on the start page and can click to download + open   |
 ## What Happens in ManiVault Studio
 When everything is set up:
 - The remote projects you defined will appear under the **Projects** section of the start page, clearly labeled and searchable.
