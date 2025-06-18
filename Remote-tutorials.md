@@ -34,17 +34,17 @@ For example:
 ```json
 [
   {
-    "title":"Working with the data hierarchy plugin",
-    "tags":["DataHierarchyPlugin","GettingStarted","SystemPlugin","ViewPlugin","Dataset","Hierarchy"],
+    "title":"Example tutorial",
+    "tags":["ExampleA", "Example B"],
     "date":"2024-11-20 12:00:00 +0000",
     "icon":"plug",
-    "summary":"Learn how to work with the data hierarchy plugin.",
-    "fullpost":"<p></details>\n",
+    "summary":"Explains how to work with the examples.",
+    "fullpost":"<p>This how remote tutorials work</p>",
     "url":"https://www.manivault.studio/tutorials/data-hierachy-plugin/",
-    "project":"https://github.com/ManiVaultStudio/core/releases/download/tutorial-projects-1.0/data-hierarchy-plugin.mv",
+    "project":""https://example.com/tutorial-project.mv",
     "minimum-version-major":1,
     "minimum-version-minor":2,
-    "plugins":["Data hierarchy","Data properties","Image Viewer"]
+    "plugins":["Example Plugin"]
   }
 ]
 ```
