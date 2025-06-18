@@ -12,7 +12,7 @@ This guide explains how plugin developers can make their **ManiVault Studio** tu
 
 ## Step-by-Step Instructions
 
-### 1. Host Projects Online  
+### 1. Host Projects Online (optional) 
 If you plan to accompany tutorials with example projects, you must place one or more projects on a web server or any web-accessible location. **ManiVault Studio** will download these projects if tutorials come with projects.
 
 ### 2. Create a Tutorials JSON File  
