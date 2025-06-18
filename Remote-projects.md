@@ -83,11 +83,13 @@ When everything is set up:
 
 ## Caveats & Notes
 All downloadable files (project's metadata JSON file and the project **.mv** files) must be a direct download link: The **URL**s must point directly to the raw file. Avoid links that:
-- Require user login
-- Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages)
+- Require user login.
+- Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages).
 - Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
 - Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
 - Latency or failure fallback: If a project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
-- Make sure to check the name of the required plugins; the name should be the same as the plugin **JSON** file. If they are not, the project will not be listed on the start page projects section.
-- If a projects **JSON** file does not adhere to [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json), or another issue occurs, the console output will give hints where the problem is located
+
+Make sure:
+- To check the name of the required plugins; the name should be the same as the plugin **JSON** file. If they are not, the project will not be listed on the start page projects section.
+- That the projects **JSON** file adheres to the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json). If your projects do not appear on the start page, check the **ManiVault Studio** console output; it will give hints where the problem is located
 
