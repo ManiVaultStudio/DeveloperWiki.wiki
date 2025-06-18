@@ -1,0 +1,91 @@
+# Adding Remote Projects to Your Plugin  
+Make your plugin even more useful by exposing remote projects directly from the **ManiVault Studio** start page.
+
+<img src="https://github.com/user-attachments/assets/22c51124-ec89-45a0-8efc-2d620e10682f" alt="Project Teaser" width="500">  
+
+*A preview of what the user will experience when remote projects are configured correctly.*
+
+---
+
+## Purpose  
+This guide explains how plugin developers can make their **ManiVault Studio** projects available remotely. These projects will show up on the **ManiVault Studio** start page, making them easily discoverable and instantly accessible by users.
+
+---
+
+## Step-by-Step Instructions
+
+### 1. Upload Your Project(s)
+Host your **.mv** project files on a publicly accessible web server. These could be on:
+- an institutional server,
+- a file hosting service,
+- or any location **ManiVault Studio** can reach via **HTTP/HTTPS**.
+
+### 2. Create a Project Metadata JSON
+Prepare a **JSON** file describing the projects you uploaded. This file must conform to [this](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json) **JSON schema**.  
+
+Each entry describes one project and should include:
+- `Title`
+- `Url` (direct download link)
+- `Summary` (HTML allowed)
+- `RequiredPlugins` list (if any plugin is not available on the user end, the project will not be listed, see the ## Caveats_and_notes section)
+- `CoreVersion`
+- `Tags`
+- `Date`
+
+For example:
+```json
+[
+  {
+    "Title": "Example Project",
+    "Url": "https://example.com/myproject.zip",
+    "Summary": "<p>Demo for my plugin</p>",
+    "RequiredPlugins": [
+      { "Name": "MyPlugin", "RepoName": "MyPluginRepo", "Version": "1.0" }
+    ],
+    "CoreVersion": { "Major": 1, "Minor": 0, "Patch": 0, "Suffix": "" },
+    "Tags": ["Demo", "MyPlugin"],
+    "Date": "2025-06-16 13:00:00"
+  }
+]
+```
+*You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/tree/feature/validate_downloaded_json_content_test/ManiVault/res/json).*
+
+### 3. Upload the JSON File
+Once your **JSON** is ready:
+- Upload it to the same (or another) accessible web location.
+- Ensure it's reachable via a direct **HTTP/HTTPS** URL.
+
+### 4. Register the JSON URL in Your Plugin
+In your plugin factory (either in `mv::PluginFactory::PluginFactory()` or `mv::PluginFactory::initialize()`), register the **JSON**'s URL with:
+
+```cpp
+mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plugin_projects.json");
+```
+
+## What Happens in ManiVault Studio
+When everything is set up:
+- The remote projects you defined will appear under the **Projects** section of the start page, clearly labeled and searchable.
+- Users can filter remote projects based on **name**, **version**, and **tags**.
+- A single click on a listed project:
+  - Downloads the **.mv** file from the URL (if already downloaded, the user decides whether to open the downloaded file or download again).
+  - Opens the project in **ManiVault Studio** automatically.
+
+*The user doesn’t need to know or care that the project was remote—it's seamless, see the teaser **GIF** at the top of this page for a preview of the experience.*
+
+## Caveats & Notes
+All downloadable files (project's metadata JSON file and the project **.mv** files) must be a direct download link: The **URL**s must point directly to the raw file. Avoid links that:
+- Require user login
+- Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages)
+- Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
+- Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
+- Latency or failure fallback: If a project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
+- Make sure to check the name of the required plugins, if 
+## Summary: Registering Remote Projects in ManiVault Studio
+
+| Step | Action                                                                          |
+|------|----------------------------------------------------------------------------------|
+| 1    | Upload your project files somewhere downloadable                                |
+| 2    | Create a **JSON** metadata file conforming to the [projects](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json) schema                    |
+| 3    | Host the **JSON** file online                                                       |
+| 4    | Register the **JSON** file in your plugin via `mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plugin_projects.json")` |
+| 5    | Users will see the project on the start page and can click to download + open   |
