@@ -49,11 +49,12 @@ For example:
 ```
 *You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/tree/feature/validate_downloaded_json_content_test/ManiVault/res/json).*
 
-3. **Upload the JSON File**  
+3. Upload the JSON File  
    Once ready, upload the tutorials JSON file to a web server so ManiVault Studio can locate and download it.
 
-4. **Add the Tutorials Data Source Name (DSN)**  
-   Add the tutorials DSN URL to the plugin factory during construction or initialization:
+4. Register the JSON URL in Your Plugin
+In your plugin factory (either in `mv::PluginFactory::PluginFactory()` or `mv::PluginFactory::initialize()`), register the **JSON**'s URL with:
 
-   ```cpp
-   getProjectsDsnsAction().addString("<url_to_the_projects_json_file>")
+```cpp
+mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_plugin_tutorials.json");
+```
