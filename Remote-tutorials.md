@@ -77,6 +77,18 @@ When everything is set up:
 - A single click on a listed tutorial:
   - Opens an empty project and adds a tutorial plugin with the content.
   - Or downloads the tutorial project**.mv** file.
-  - Opens the project in **ManiVault Studio** automatically.
 
 *The user doesn’t need to know or care that the tutorial (and its project) was remote—it's seamless, see the teaser **GIF** at the top of this page for a preview of the experience.*
+
+## Caveats & Notes
+All downloadable files (tutorials metadata JSON file and the project **.mv** files) must be a direct download link: The **URLs** must point directly to the raw file. Avoid links that:
+- Require user login.
+- Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages).
+- Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
+- Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
+- Latency or failure fallback: If a tutorial and/or its associated project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
+
+Make sure:
+- To check the names of the plugins; the name should be the same as in the plugin **JSON** file. If they are not, the tutorial will not be listed on the start page tutorials section.
+- That the **tutorials JSON** file adheres to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json). If your tutorials do not appear on the start page, check the **ManiVault Studio** console output; it will give hints where the problem is located
+
