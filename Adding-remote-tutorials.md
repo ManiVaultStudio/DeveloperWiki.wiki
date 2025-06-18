@@ -1,13 +1,14 @@
 Make your plugin even more useful by exposing remote tutorials directly from the **ManiVault Studio** start page.
 
-<img src="https://github.com/user-attachments/assets/4f9b0de9-c927-41e6-b560-93268356addd" alt="Project Teaser" width="500">  
+<img src="https://github.com/user-attachments/assets/4f9b0de9-c927-41e6-b560-93268356addd" alt="TutorialTeaser" width="500">  
 
 *A preview of what the user will experience when remote tutorials are configured correctly.*
 
 ---
 
 ## Purpose  
-This guide explains how plugin developers can make their **ManiVault Studio** tutorials available remotely. These tutorials will show up on the **ManiVault Studio** start page, making them easily discoverable and instantly accessible by users. The will also be available from the corresponding plugin **learning center** and the **global learning center**:
+This guide explains how plugin developers can make their **ManiVault Studio** tutorials available remotely. These tutorials will show up on the **ManiVault Studio** start page, making them easily discoverable and instantly accessible by users. They will also be available from the corresponding plugin **learning center**, the **global learning center**, and from the main menu:
+<img src="https://github.com/user-attachments/assets/538e485e-1f3b-4492-be1a-2d70819bfc96" alt="Tutorial Launch" width="500">  
 
 ---
 
