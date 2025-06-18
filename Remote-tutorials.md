@@ -81,7 +81,7 @@ When everything is set up:
 *The user doesn’t need to know or care that the tutorial (and its project) was remote—it's seamless, see the teaser **GIF** at the top of this page for a preview of the experience.*
 
 ## Caveats & Notes
-All downloadable files (tutorials metadata JSON file and the project **.mv** files) must be a direct download link: The **URLs** must point directly to the raw file. Avoid links that:
+All downloadable files (**tutorials JSON** file and the project **.mv** files) must be a direct download link: The **URLs** must point directly to the raw file. Avoid links that:
 - Require user login.
 - Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages).
 - Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
