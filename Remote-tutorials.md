@@ -14,7 +14,10 @@ This guide explains how plugin developers can make their **ManiVault Studio** tu
 ## Step-by-Step Instructions
 
 ### 1. Host Projects Online (optional) 
-If you plan to accompany tutorials with example projects, you must place one or more projects on a web server or any web-accessible location. **ManiVault Studio** will download these projects if tutorials come with projects.
+If you plan to accompany tutorials with example projects, you must place one or more projects on a web server or any web-accessible location. **ManiVault Studio** will download these projects if tutorials come with projects. These projects could be uploaded to:
+- an institutional server,
+- a file hosting service,
+- or any location **ManiVault Studio** can reach via **HTTP/HTTPS**.
 
 ### 2. Create a Tutorials JSON File  
 The plugin developer must create a **JSON** file describing the tutorials they want to expose to **ManiVault Studio** users. This file must conform to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json). Each tutorial entry in the JSON can include information about the tutorial and optionally a project download link.
