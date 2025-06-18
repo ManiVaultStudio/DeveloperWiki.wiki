@@ -14,7 +14,7 @@
 
 # Remote data
 - [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
-- [Tutorials](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/Remote-tutorials)
+- [Tutorials](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-tutorials)
 
 # Data Hierarchy Interaction
 - [Getting Child Datasets](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Children-Datasets)
