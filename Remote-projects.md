@@ -21,13 +21,13 @@ Host your **.mv** project files on a publicly accessible web server. These could
 - or any location **ManiVault Studio** can reach via **HTTP/HTTPS**.
 
 ### 2. Create a Project Metadata JSON
-Prepare a **JSON** file describing the projects you uploaded. This file must conform to [this](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json) **JSON schema**.  
+Prepare a **JSON** file describing the projects you uploaded. This file must conform to the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json).  
 
 Each entry describes one project and should include:
 - `Title`
 - `Url` (direct download link)
 - `Summary` (HTML allowed)
-- `RequiredPlugins` list (if any plugin is not available on the user end, the project will not be listed, see the ## Caveats_and_notes section)
+- `RequiredPlugins` list (if any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](##Caveats_&_notes) section for more info)
 - `CoreVersion`
 - `Tags`
 - `Date`
@@ -62,6 +62,15 @@ In your plugin factory (either in `mv::PluginFactory::PluginFactory()` or `mv::P
 mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plugin_projects.json");
 ```
 
+## Summary: Registering Remote Projects in ManiVault Studio
+
+| Step | Action                                                                          |
+|------|----------------------------------------------------------------------------------|
+| 1    | Upload your project files somewhere downloadable                                |
+| 2    | Create a **JSON** metadata file conforming to the [projects](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json) schema                    |
+| 3    | Host the **JSON** file online                                                       |
+| 4    | Register the **JSON** file in your plugin via `mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plugin_projects.json")` |
+| 5    | Users will see the project on the start page and can click to download + open   |
 ## What Happens in ManiVault Studio
 When everything is set up:
 - The remote projects you defined will appear under the **Projects** section of the start page, clearly labeled and searchable.
@@ -79,13 +88,6 @@ All downloadable files (project's metadata JSON file and the project **.mv** fil
 - Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
 - Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
 - Latency or failure fallback: If a project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
-- Make sure to check the name of the required plugins, if 
-## Summary: Registering Remote Projects in ManiVault Studio
+- Make sure to check the name of the required plugins; the name should be the same as the plugin **JSON** file. If they are not, the project will not be listed on the start page projects section.
+- If a projects **JSON** file does not adhere to [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json), or another issue occurs, the console output will give hints where the problem is located
 
-| Step | Action                                                                          |
-|------|----------------------------------------------------------------------------------|
-| 1    | Upload your project files somewhere downloadable                                |
-| 2    | Create a **JSON** metadata file conforming to the [projects](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json) schema                    |
-| 3    | Host the **JSON** file online                                                       |
-| 4    | Register the **JSON** file in your plugin via `mv::PluginFactory::getProjectsDsnsAction().addString("https://example.com/my_plugin_projects.json")` |
-| 5    | Users will see the project on the start page and can click to download + open   |
