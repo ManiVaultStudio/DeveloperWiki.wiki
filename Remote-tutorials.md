@@ -7,7 +7,7 @@ Make your plugin even more useful by exposing remote tutorials directly from the
 ---
 
 ## Purpose  
-This guide explains how plugin developers can make their **ManiVault Studio** tutorials available remotely. These tutorials will show up on the **ManiVault Studio** start page, making them easily discoverable and instantly accessible by users.
+This guide explains how plugin developers can make their **ManiVault Studio** tutorials available remotely. These tutorials will show up on the **ManiVault Studio** start page, making them easily discoverable and instantly accessible by users. The will also be available from the corresponding plugin **learning center** and the **global learning center**:
 
 ---
 
