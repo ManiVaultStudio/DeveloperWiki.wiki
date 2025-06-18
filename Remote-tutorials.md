@@ -59,3 +59,13 @@ In your plugin factory (either in `mv::PluginFactory::PluginFactory()` or `mv::P
 ```cpp
 mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_plugin_tutorials.json");
 ```
+
+## Summary: Registering Remote Tutorials in ManiVault Studio
+
+| Step | Action                                                                          |
+|------|----------------------------------------------------------------------------------|
+| 1    | Upload your project files somewhere downloadable (optional)                               |
+| 2    | Create a **JSON** metadata file conforming to the [tutorials](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json) schema                    |
+| 3    | Host the **JSON** file online                                                       |
+| 4    | Register the **JSON** file in your plugin via `mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_plugin_tutorials.json")` |
+| 5    | Users will see the tutorials on the start page and can click to download + open   |
