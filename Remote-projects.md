@@ -27,7 +27,7 @@ Each entry describes one project and should include:
 - `Title`
 - `Url` (direct download link)
 - `Summary` (HTML allowed)
-- `RequiredPlugins` list (if any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](##Caveats_&_notes) section for more info)
+- `RequiredPlugins` list (if any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](##Caveats-&-notes) section for more info)
 - `CoreVersion`
 - `Tags`
 - `Date`
