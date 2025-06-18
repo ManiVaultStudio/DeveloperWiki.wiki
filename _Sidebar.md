@@ -12,6 +12,9 @@
 - [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 
+# Remote data
+- [Adding remote projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/Remote-projects)
+
 # Data Hierarchy Interaction
 - [Getting Child Datasets](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Children-Datasets)
 
