@@ -67,7 +67,7 @@ mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_pl
 | 1    | Upload your tutorial project file(s) somewhere downloadable (optional)                               |
 | 2    | Create a **tutorials JSON** file conforming to the [tutorials](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json) schema                    |
 | 3    | Host the **tutorials JSON** file online                                                       |
-| 4    | Register the **tutorials JSON** file in your plugin via `mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_plugin_tutorials.json")` |
+| 4    | Register the **tutorials JSON** file in your plugin via `mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/tutorials.json")` |
 | 5    | Users will see the tutorial(s) on the start page and can click to download + open   |
 
 ## What Happens in ManiVault Studio
