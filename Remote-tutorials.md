@@ -68,4 +68,15 @@ mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_pl
 | 2    | Create a **JSON** metadata file conforming to the [tutorials](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json) schema                    |
 | 3    | Host the **JSON** file online                                                       |
 | 4    | Register the **JSON** file in your plugin via `mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_plugin_tutorials.json")` |
-| 5    | Users will see the tutorials on the start page and can click to download + open   |
+| 5    | Users will see the tutorial(s) on the start page and can click to download + open   |
+
+## What Happens in ManiVault Studio
+When everything is set up:
+- The remote tutorials you defined will appear under the **Tutorials** section of the start page, clearly labeled and searchable.
+- Users can filter remote tutorials based on **name**, **version**, and **tags**.
+- A single click on a listed tutorial:
+  - Opens an empty project and adds a tutorial plugin with the content.
+  - Or downloads the tutorial project**.mv** file.
+  - Opens the project in **ManiVault Studio** automatically.
+
+*The user doesn’t need to know or care that the tutorial (and its project) was remote—it's seamless, see the teaser **GIF** at the top of this page for a preview of the experience.*
