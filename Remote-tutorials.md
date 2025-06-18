@@ -50,10 +50,10 @@ For example:
 ```
 *You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/tree/feature/validate_downloaded_json_content_test/ManiVault/res/json).*
 
-3. Upload the JSON File  
+### 3. Upload the JSON File  
    Once ready, upload the tutorials JSON file to a web server so ManiVault Studio can locate and download it.
 
-4. Register the JSON URL in Your Plugin
+### 4. Register the JSON URL in Your Plugin
 In your plugin factory (either in `mv::PluginFactory::PluginFactory()` or `mv::PluginFactory::initialize()`), register the **JSON**'s URL with:
 
 ```cpp
