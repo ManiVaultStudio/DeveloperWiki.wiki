@@ -41,7 +41,7 @@ For example:
     "summary":"Explains how to work with the examples.",
     "fullpost":"<p>This how remote tutorials work</p>",
     "url":"https://www.manivault.studio/tutorials/data-hierachy-plugin/",
-    "project":""https://example.com/tutorial-project.mv",
+    "project":"https://example.com/tutorial-project.mv",
     "minimum-version-major":1,
     "minimum-version-minor":2,
     "plugins":["Example Plugin"]
