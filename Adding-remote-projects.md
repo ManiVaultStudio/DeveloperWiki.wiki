@@ -81,14 +81,14 @@ When everything is set up:
 *The user doesn’t need to know or care that the project was remote—it's seamless, see the teaser **GIF** at the top of this page for a preview of the experience.*
 
 ## Caveats & Notes
-All downloadable files (project's metadata JSON file and the project **.mv** files) must be a direct download link: The **URL**s must point directly to the raw file. Avoid links that:
+All downloadable files (**projects JSON** file and the project **.mv** files) must be a direct download link: The **URLs** must point directly to the raw file. Avoid links that:
 - Require user login.
-- Redirect to a download confirmation page (e.g., Google Drive, Dropbox UI pages).
+- Redirect to a download confirmation page (e.g., **Google Drive**, **Dropbox UI** pages).
 - Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
 - Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
 - Latency or failure fallback: If a project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
 
 Make sure:
 - To check the name of the required plugins; the name should be the same as the plugin **JSON** file. If they are not, the project will not be listed on the start page projects section.
-- That the projects **JSON** file adheres to the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json). If your projects do not appear on the start page, check the **ManiVault Studio** console output; it will give hints where the problem is located
+- That the **projects JSON** file adheres to the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json). If your projects do not appear on the start page, check the **ManiVault Studio** console output; it will give hints where the problem is located
 
