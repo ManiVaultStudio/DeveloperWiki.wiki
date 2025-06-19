@@ -80,7 +80,7 @@ When everything is set up:
 - Users can filter remote tutorials based on **name**, **version**, and **tags**.
 - A single click on a listed tutorial:
   - Opens an empty project and adds a tutorial plugin with the content.
-  - Or downloads the tutorial project**.mv** file.
+  - Or downloads the tutorial project **.mv** file.
 
 *The user doesn’t need to know or care that the tutorial (and its project) was remote—it's seamless, see the teaser **GIF** at the top of this page for a preview of the experience.*
 
