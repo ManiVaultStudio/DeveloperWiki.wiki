@@ -36,21 +36,24 @@ Each entry describes one project and should include:
 
 For example:
 ```json
-[
-  {
-    "title":"Example tutorial",
-    "tags":["ExampleA", "Example B"],
-    "date":"2024-11-20 12:00:00 +0000",
-    "icon":"plug",
-    "summary":"Explains how to work with the examples.",
-    "fullpost":"<p>This how remote tutorials work</p>",
-    "url":"https://www.manivault.studio/tutorials/data-hierachy-plugin/",
-    "project":"https://example.com/tutorial-project.mv",
-    "minimum-version-major":1,
-    "minimum-version-minor":2,
-    "plugins":["Example Plugin"]
-  }
-]
+{
+  "tutorials":
+  [
+    {
+      "title":"Example tutorial",
+      "tags":["ExampleA", "Example B"],
+      "date":"2024-11-20 12:00:00 +0000",
+      "icon":"plug",
+      "summary":"Explains how to work with the examples.",
+      "fullpost":"<p>This how remote tutorials work</p>",
+      "url":"https://www.manivault.studio/tutorials/data-hierachy-plugin/",
+      "project":"https://example.com/tutorial-project.mv",
+      "minimum-version-major":1,
+      "minimum-version-minor":2,
+      "plugins":["Example Plugin"]
+    }
+  ]
+}
 ```
 *You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/tree/feature/validate_downloaded_json_content_test/ManiVault/res/json).*
 
