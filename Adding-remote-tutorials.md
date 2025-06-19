@@ -26,7 +26,7 @@ The plugin developer must create a **JSON** file describing the tutorials they w
 Each entry describes one project and should include:
 - `title`, the tutorial title.
 - `project`, link to optional project file.
-- `summary`, tutorial description (HTML allowed).
+- `summary`, tutorial description (**HTML** is allowed).
 - `fullPost`, the tutorial **HTML** content.
 - `plugins` list (if any plugin is not available on the user end, the tutorial project will not be able to load, see the [Caveats and notes](#Caveats--Notes) section for more info).
 - `tags`, additional tags (add the `GettingStarted` for the tutorial to show on the start page).
