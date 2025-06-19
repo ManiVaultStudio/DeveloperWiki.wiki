@@ -25,10 +25,10 @@ The plugin developer must create a **JSON** file describing the tutorials they w
 
 Each entry describes one project and should include:
 - `title`, the tutorial title.
-- `url`, link to optional project file.
+- `project`, link to optional project file.
 - `summary`, tutorial description (HTML allowed).
 - `fullPost`, the tutorial **HTML** content.
-- `requiredPlugins` list (if any plugin is not available on the user end, the tutorial project will not be able to load, see the [Caveats and notes](#Caveats--Notes) section for more info).
+- `plugins` list (if any plugin is not available on the user end, the tutorial project will not be able to load, see the [Caveats and notes](#Caveats--Notes) section for more info).
 - `tags`, additional tags (add the `GettingStarted` for the tutorial to show on the start page).
 - `date`, the date the tutorial was published.
 - `minimum-version-major`, the major part of the minimum `ManiVault Studio` version.
