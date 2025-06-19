@@ -29,7 +29,7 @@ Each entry describes one project and should include:
 - `summary`, tutorial description (HTML allowed).
 - `fullPost`, the tutorial **HTML** content.
 - `requiredPlugins` list (if any plugin is not available on the user end, the tutorial project will not be able to load, see the [Caveats and notes](#Caveats--Notes) section for more info).
-- `tags`, additional tags.
+- `tags`, additional tags (add the `GettingStarted` for the tutorial to show on the start page).
 - `date`, the date the tutorial was published.
 - `minimum-version-major`, the major part of the minimum `ManiVault Studio` version.
 - `minimum-version-minor`, the minor part of the minimum `ManiVault Studio` version.
