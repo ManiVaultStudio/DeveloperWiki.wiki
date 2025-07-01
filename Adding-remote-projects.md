@@ -22,14 +22,17 @@ Host your **.mv** project files on a publicly accessible web server. These could
 ### 2. Create a Project Metadata JSON
 Prepare a **JSON** file describing the projects you uploaded. This file must conform to the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json).  
 
-Each entry describes one project and should include:
-- `Title`
-- `Url` (direct download link)
-- `Summary` (HTML allowed)
-- `RequiredPlugins` list (if any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](#Caveats--Notes) section for more info)
-- `CoreVersion`
-- `Tags`
-- `Date`
+Each entry describes one project:
+| Name | Required | Notes |
+|-------------------|-----|------|
+| `title`           | ✅ | |
+| `group`           |   | The group to which this project belongs (the project will be accessible by expanding this group in the GUI). |
+| `url`             | ✅ | Provide a (direct download link) |
+| `summary`         | ✅ | HTML formatting is allowed. |
+| `requiredPlugins` | ✅ | If any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](#Caveats--Notes) section for more info). |
+| `coreVersion`     | ✅ | For more info, see the example. |
+| `tags`     | ✅ | |
+| `date`     | ✅ | |
 
 For example:
 ```json
