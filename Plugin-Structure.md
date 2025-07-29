@@ -82,11 +82,20 @@ Required fields:
 
 Optional:
 - `type`: Plugin type, may be handled by CMake helper function `mv_handle_plugin_config` 
-- `version::plugin`: Version of the plugin , is handled by CMake helper function `mv_handle_plugin_config` 
+- `version::plugin`: Version of the plugin, is handled by CMake helper function `mv_handle_plugin_config` 
 - `version::core`: Version(s) of the core that this plugin version has been tested against
 - `menuName`: Entry in drop down menus [Only Loader and Writer types] 
 
 The CMake helper function `mv_handle_plugin_config` may be used to automatically append plugin version and the version of the core that the plugin is built against to the plugin library file. When using this function, `version::plugin` becomes a required field as well.
+
+The CMake entry:
+```cmake
+mv_handle_plugin_config(${PROJECT})
+```
+will automatically append the plugin version and the core version that is currently build against (not the exact version from the `PluginInfo.json`) to output library name, e.g. for the `ScatterplotPlugin`:
+ - `ScatterplotPlugin_p1.0.0_c1.4.0.dll` on Windows
+ - `libScatterplotPlugin_p1.0.0_c1.4.0.dylib` on Mac
+ - `libScatterplotPlugin_p1.0.0_c1.4.0.so` on Linux
 
 ## Plugin help menu entry
 It is always helpful to provide information about how a plugin works, e.g. description of settings or a listing of features.
