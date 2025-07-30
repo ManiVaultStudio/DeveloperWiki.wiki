@@ -88,7 +88,7 @@ When everything is set up:
 All downloadable files (**projects JSON** file and the project **.mv** files) must be a direct download link: The **URLs** must point directly to the raw file. Avoid links that:
 - Require user login.
 - Redirect to a download confirmation page; this is not guaranteed to work (e.g. **OSF**, **Google Drive**, and **Dropbox UI** pages).
-- Use **HTTPS** whenever possible: This avoids security warnings or failed downloads in corporate/firewalled environments.
+- Ensure **HTTPS** download is enabled (HTTP is not allowed).
 - Test everything: Always test your setup in a clean **ManiVault Studio** environment before sharing with users.
 - Latency or failure fallback: If a project fails to download or is offline, it will not be shown. Ensure your hosting is reliable.
 
