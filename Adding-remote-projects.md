@@ -35,7 +35,9 @@ Each entry describes one project:
 | `tags`     | ✅ | |
 | `date`     | ✅ | |
 | `hardwareRequirements` | | Minimum and recommended hardware requirements for loading the project. |
+
 For example:
+
 ```json
 [
   {
