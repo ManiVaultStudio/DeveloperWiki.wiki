@@ -17,23 +17,24 @@ This guide explains how plugin developers can make their **ManiVault Studio** pr
 Host your **.mv** project files on a publicly accessible web server. These could be on:
 - an institutional server,
 - a file hosting service,
-- or any location **ManiVault Studio** can reach via **HTTP/HTTPS**.
+- or any location **ManiVault Studio** can reach via **HTTPS**.
 
 ### 2. Create a Project Metadata JSON
-Prepare a **JSON** file describing the projects you uploaded. This file must conform to the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json).  
+Prepare a **JSON** file describing the projects you uploaded. This file must conform to the rules of the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json).  
 
 Each entry describes one project:
 | Name | Required | Notes |
 |-------------------|-----|------|
 | `title`           | ✅ | |
 | `group`           |   | The group to which this project belongs (the project will be accessible by expanding this group in the GUI). |
+| `startup` | | Flags the project as a startup project (for future use)
 | `url`             | ✅ | Provide a (direct download link) |
 | `summary`         | ✅ | HTML formatting is allowed. |
-| `requiredPlugins` | ✅ | If any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](#Caveats--Notes) section for more info). |
+| `requiredPlugins` | ✅ | If any plugin is not available on the user end, the project will not be listed, see the [Caveats and notes](#Caveats--Notes) section for more info. |
 | `coreVersion`     | ✅ | For more info, see the example. |
 | `tags`     | ✅ | |
 | `date`     | ✅ | |
-
+| `hardwareRequirements` | | Minimum and recommended hardware requirements for loading the project. |
 For example:
 ```json
 [
