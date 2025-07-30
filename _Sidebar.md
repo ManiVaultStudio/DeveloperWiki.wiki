@@ -12,7 +12,7 @@
 - [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 
-# Remote data
+# Remote content
 - [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
 - [Tutorials](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-tutorials)
 
