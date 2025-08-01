@@ -34,6 +34,7 @@ Each entry describes one project:
 | `coreVersion`     | ✅ | For more info, see the example. |
 | `tags`     | ✅ | |
 | `date`     | ✅ | |
+| `downloadSize` | | Set this value if the download size cannot be established automatically by ManiVault (in case of URLs with redirects). |
 | `hardwareRequirements` | | Minimum and recommended hardware requirements for loading the project. |
 
 For example:
