@@ -54,7 +54,8 @@ For example:
   }
 ]
 ```
-*You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/tree/feature/validate_downloaded_json_content_test/ManiVault/res/json).*
+*You can find **ManiVault Studio** **JSON schemas** [here]
+(https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/projects.schema.json).*
 
 ### 3. Upload the JSON File
 Once your **JSON** is ready:
