@@ -20,7 +20,7 @@ Host your **.mv** project files on a publicly accessible web server. These could
 - or any location **ManiVault Studio** can reach via **HTTPS**.
 
 ### 2. Create a Project Metadata JSON
-Prepare a **JSON** file describing the projects you uploaded. This file must conform to the rules of the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/projects.schema.json).  
+Prepare a **JSON** file describing the projects you uploaded. This file must conform to the rules of the [projects JSON schema](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/projects.schema.json).  
 
 Each entry describes one project:
 | Name | Required | Notes |
@@ -42,20 +42,20 @@ For example:
 ```json
 [
   {
-    "Title": "Example Project",
-    "Url": "https://example.com/myproject.zip",
-    "Summary": "<p>Demo for my plugin</p>",
-    "RequiredPlugins": [
-      { "Name": "MyPlugin", "RepoName": "MyPluginRepo", "Version": "1.0" }
+    "title": "Example Project",
+    "url": "https://example.com/myproject.zip",
+    "summary": "<p>Demo for my plugin</p>",
+    "requiredPlugins": [
+      { "name": "MyPlugin", "repoName": "MyPluginRepo", "version": "1.0" }
     ],
-    "CoreVersion": { "Major": 1, "Minor": 0, "Patch": 0, "Suffix": "" },
-    "Tags": ["Demo", "MyPlugin"],
-    "Date": "2025-06-16 13:00:00"
+    "coreVersion": { "major": 1, "minor": 0, "patch": 0, "suffix": "" },
+    "tags": ["Demo", "MyPlugin"],
+    "date": "2025-06-16 13:00:00"
   }
 ]
 ```
 *You can find **ManiVault Studio** **JSON schemas** [here]
-(https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/projects.schema.json).*
+(https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/).*
 
 ### 3. Upload the JSON File
 Once your **JSON** is ready:
