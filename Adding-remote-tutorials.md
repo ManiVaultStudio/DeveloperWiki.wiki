@@ -21,7 +21,7 @@ If you plan to accompany tutorials with example projects, you must place one or 
 - or any location **ManiVault Studio** can reach via **HTTP/HTTPS**.
 
 ### 2. Create a Tutorials JSON File  
-The plugin developer must create a **JSON** file describing the tutorials they want to expose to **ManiVault Studio** users. This file must conform to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json). Each tutorial entry in the JSON can include information about the tutorial and optionally a project download link.
+The plugin developer must create a **JSON** file describing the tutorials they want to expose to **ManiVault Studio** users. This file must conform to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/tutorials.schema.json). Each tutorial entry in the JSON can include information about the tutorial and optionally a project download link.
 
 Each entry describes one project and should include:
 - `title`, the tutorial title.
@@ -55,7 +55,7 @@ For example:
   ]
 }
 ```
-*You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/tree/feature/validate_downloaded_json_content_test/ManiVault/res/json).*
+*You can find other **ManiVault Studio** **JSON schemas** [here](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/).*
 
 ### 3. Upload the JSON File  
    Once ready, upload the tutorials JSON file to a web server so ManiVault Studio can locate and download it.
@@ -72,7 +72,7 @@ mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/my_pl
 | Step | Action                                                                          |
 |------|----------------------------------------------------------------------------------|
 | 1    | Upload your tutorial project file(s) somewhere downloadable (optional)                               |
-| 2    | Create a **tutorials JSON** file conforming to the [tutorials](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json) schema                    |
+| 2    | Create a **tutorials JSON** file conforming to the [tutorials](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/tutorials.schema.json) schema                    |
 | 3    | Host the **tutorials JSON** file online                                                       |
 | 4    | Register the **tutorials JSON** file in your plugin via `mv::PluginFactory::getTutorialsDsnsAction().addString("https://example.com/tutorials.json")` |
 | 5    | Users will see the tutorial(s) on the start page and can click to download + open   |
@@ -97,5 +97,5 @@ All downloadable files (**tutorials JSON** file and the project **.mv** files) m
 
 ~~Make sure:~~
 ~~- To check the names of the plugins; the name should be the same as in the plugin **JSON** file. If they are not, the tutorial will not be listed on the start page tutorials section.~~
-~~- That the **tutorials JSON** file adheres to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/feature/validate_downloaded_json_content_test/ManiVault/res/json/tutorials.schema.json). If your tutorials do not appear on the start page, check the **ManiVault Studio** console output; it will give hints where the problem is located~~
+~~- That the **tutorials JSON** file adheres to the [tutorials JSON schema](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/res/json/tutorials.schema.json). If your tutorials do not appear on the start page, check the **ManiVault Studio** console output; it will give hints where the problem is located~~
 
