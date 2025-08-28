@@ -26,6 +26,7 @@ Each entry describes one project:
 | Name | Required | Notes |
 |-------------------|-----|------|
 | `title`           | ✅ | |
+| `ignore`           |  | Do not list the project when this option is `true` |
 | `group`           |   | The group to which this project belongs (the project will be accessible by expanding this group in the GUI). |
 | `startup` | | Flags the project as a startup project (for future use)
 | `url`             | ✅ | Provide a (direct download link) |
