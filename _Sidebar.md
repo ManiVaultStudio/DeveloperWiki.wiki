@@ -22,3 +22,4 @@
 # Additional Topics
 - [FAQ](https://github.com/ManiVaultStudio/PublicWiki/wiki/FAQ)
 - [Available Plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Available-Plugins)
+- [Sentry Support](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/sentry-support)
