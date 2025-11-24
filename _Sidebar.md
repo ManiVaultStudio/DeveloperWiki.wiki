@@ -12,6 +12,10 @@
 - [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 
+# Building applications
+- [Customizing the application](https://github.com/ManiVaultStudio/PublicWiki/wiki/Customizing-Application)
+- [Limiting plugins' visibility]()
+
 # Remote content
 - [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
 - [Tutorials](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-tutorials)
