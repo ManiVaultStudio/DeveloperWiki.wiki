@@ -13,7 +13,7 @@
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 
 # Building applications
-- [Customizing the application](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
+- [App Customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
 - [Limiting plugins' visibility]()
 
 # Remote content
