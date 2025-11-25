@@ -122,7 +122,7 @@ These three fields are **mandatory** and together determine where application se
 - **Preview splash screen**  
   Allows you to preview the current splash screen directly from the UI.
 
-The splash screen is typically defined by `assets/SplashScreen.html` in the customization directory. (A separate tutorial can go into detail on how to create and style this file.)
+The splash screen is typically defined by `assets/SplashScreen.html` in the customization directory. A splash screen customization tutorial will follow soon.
 
 ### About dialog text
 
