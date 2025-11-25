@@ -14,7 +14,7 @@
 
 # Building applications
 - [App Customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
-- [Publishing Projects]()
+
 
 # Remote content
 - [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
