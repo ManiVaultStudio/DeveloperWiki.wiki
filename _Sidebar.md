@@ -14,7 +14,6 @@
 
 # Building applications
 - [App Customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
-- [Limiting plugins' visibility]()
 
 # Remote content
 - [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
