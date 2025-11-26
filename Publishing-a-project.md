@@ -59,11 +59,8 @@ Before you publish, it helps to:
 ---
 
 ### Publishing a project
-
-> The exact UI labels and menu locations may differ slightly between applications built on ManiVault. The steps below describe the typical flow; adapt them to your viewer’s terminology.
-
 1. **Open the project you want to publish**
-   - Start your ManiVault-based viewer.
+   - Start ManiVault Studio.
    - Load the project that you prepared in the previous section.
 
 2. **Open the publish command**
@@ -71,10 +68,10 @@ Before you publish, it helps to:
      ```text
      Main menu → Publish project…
      ```
-   - This opens the publish dialog or wizard.
+   - This opens the publish dialog wizard.
 
 3. **Choose basic metadata**
-   - Set the **published project name** (this is what end users will see in the application).
+   - Set the **published project title** (this is what end users will see in the application).
    - Optionally specify:
      - A **version** for the published project.
      - A **description** or subtitle that explains what the project is about.
