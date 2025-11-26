@@ -14,7 +14,7 @@
 
 # Building applications
 - [App customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
-
+- [Splash screen customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/Splash-screen-Customization)
 
 # Remote content
 - [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
