@@ -16,10 +16,8 @@
 - [App customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
 - [Splash screen customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/Splash-screen-Customization)
 - [Publishing a project](https://github.com/ManiVaultStudio/PublicWiki/wiki/Publishing-a-project)
-
-# Remote content
-- [Projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
-- [Tutorials](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-tutorials)
+- [Hosting projects](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-projects)
+- [Hosting tutorials](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/adding-remote-tutorials)
 
 # Data Hierarchy Interaction
 - [Getting Child Datasets](https://github.com/ManiVaultStudio/PublicWiki/wiki/Getting-Children-Datasets)
