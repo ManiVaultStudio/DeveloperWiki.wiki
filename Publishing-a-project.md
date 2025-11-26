@@ -67,7 +67,10 @@ Before you publish, it helps to:
    - Load the project that you prepared in the previous section.
 
 2. **Open the publish command**
-   - Use the viewer’s publish functionality (for example, a **“Publish project…”** action in the **File** or **Project** menu).
+   - In the main window, go to:
+     ```text
+     Main menu → Publish project…
+     ```
    - This opens the publish dialog or wizard.
 
 3. **Choose basic metadata**
