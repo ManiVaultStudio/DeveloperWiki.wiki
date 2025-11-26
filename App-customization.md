@@ -24,9 +24,7 @@ All app-specific customization lives in the **customization directory**. By defa
 <app_dir>/Customization
 ```
 
-From C++ code, you can query this location via  
-`mv::util::StandardPaths`  
-(see `ManiVault/src/util/StandardPaths.h` in the core repository).
+From C++ code, you can query this location via [mv::util::StandardPaths](ManiVault/src/util/StandardPaths.h).
 
 The directory layout is:
 
