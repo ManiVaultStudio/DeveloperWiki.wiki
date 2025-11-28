@@ -37,4 +37,4 @@ It is the result of a collaboration between the **Division of Image Processing a
 The project falls under the **LGPL-3.0 license** which can be read about in detail [here](https://github.com/ManiVaultStudio/core/blob/master/LICENSE)
 
 ## Latest version
-The latest version of ManiVault Studio is **0.9**
+The latest version of ManiVault Studio is **1.3**
