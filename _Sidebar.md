@@ -11,6 +11,7 @@
 - [Plugin structure](https://github.com/ManiVaultStudio/PublicWiki/wiki/Plugin-Structure)
 - [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
+- [Learning center]() (coming soon!)
 
 # Building applications
 - [App customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
