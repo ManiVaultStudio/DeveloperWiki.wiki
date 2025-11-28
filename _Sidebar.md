@@ -6,6 +6,7 @@
 - [Dataset Handling](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling)
   - [Dataset operations](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling#general-dataset-operations)
   - [Point data](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dataset-handling#point-data)
+- [Querying standard paths](querying-standard-paths)
 
 # Building plugins
 - [Plugin structure](https://github.com/ManiVaultStudio/PublicWiki/wiki/Plugin-Structure)
