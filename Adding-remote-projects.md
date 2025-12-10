@@ -26,6 +26,7 @@ Each entry describes one project:
 | Name | Required | Notes |
 |-------------------|-----|------|
 | `title`           | ✅ | |
+| `uuid` | ✅ | This is neceassary to reference the project unambiguously, you should generate one yourself with a [UUID generator](https://www.uuidgenerator.net/). 
 | `ignore`           |  | Do not list the project when this option is `true` |
 | `group`           |   | The group to which this project belongs (the project will be accessible by expanding this group in the GUI). |
 | `startup` | | Flags the project as a startup project (for future use)
@@ -44,6 +45,7 @@ For example:
 [
   {
     "title": "Example Project",
+    "uuid": "b730760f-b494-4d99-b584-419a64ccb2d5",
     "url": "https://example.com/myproject.zip",
     "summary": "<p>Demo for my plugin</p>",
     "requiredPlugins": [
