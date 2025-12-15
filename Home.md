@@ -5,7 +5,7 @@
 ManiVault Studio is a modular plug-in visualization system intended for high-dimensional data exploration.
 
 The system allows for creating custom visualization applications tailored especially to your specific field, data and preferences.
-Applications are composed of a number of modular 'lego-brick' plug-ins, that can be combined to fit your needs.
+Applications are composed of a number of modular plugins, that can be combined to fit your needs.
 The plug-ins are fully self-encapsulated, but can communicate through a common core.
 
 ## Using the system
