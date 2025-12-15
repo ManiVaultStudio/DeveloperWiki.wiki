@@ -27,5 +27,6 @@
 
 # Additional Topics
 - [FAQ](https://github.com/ManiVaultStudio/PublicWiki/wiki/FAQ)
+- [Best practices: version control](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/Best-practices:-Version-control)
 - [Available Plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Available-Plugins)
 - [Sentry Support](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/sentry-support)
