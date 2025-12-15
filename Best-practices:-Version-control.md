@@ -18,4 +18,5 @@ The main collaborative development of ManiVault takes place on [github.com/ManiV
   - Do not develop new features based on release branches
   - Do not branch of from release branches
   - Only cherry-pick changes (e.g. fixes) from main to release branches
+- Avoid committing generated or binary files by keeping .gitignore file up-to-date
 - Make your life easier with a [git GUI client](https://git-scm.com/tools/guis) and the [git cheat-sheet](https://git-scm.com/cheat-sheet)
