@@ -14,7 +14,7 @@
 - [Writing your first plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Writing-your-first-Plugin)
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 - [Learning center]() (coming soon!)
-- [GUI]() (coming soon!)
+- [Action GUI building blocks](https://github.com/ManiVaultStudio/PublicWiki/wiki/action-gui-building-blocks)
 # Building applications
 - [App customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
 - [Splash screen customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/Splash-screen-Customization)
