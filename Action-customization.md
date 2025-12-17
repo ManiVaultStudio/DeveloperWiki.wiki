@@ -72,4 +72,18 @@ layout->addWidget(decimalActions->createWidget(this));
 ```
 
 ## Customization using widget post-processing
-In scenarios where the built-in behavior and look are insufficient, the created widget can be modified immediately after creation.
+In scenarios where the built-in behavior and look are insufficient, the created widget can be modified immediately after creation using the  [mv::gui::WidgetAction::WidgetConfigurationFunction](https://github.com/ManiVaultStudio/core/blob/5edd73e3e9ce1d8601864f25896226651de4f509/ManiVault/src/actions/WidgetAction.h#L41). This function is set in two ways:
+`action->setWidgetConfigurationFunction()`
+or during widget creation:
+```cpp
+
+// Create the decimal action
+auto decimalAction = new DecimalAction(this, "My decimal");
+
+// Create the lambda that will be executed immediately after creation
+auto widgetEdit = []() -> void {
+};
+
+// Widget configuration function widgetEdit will be executed immediately after creation
+action->createWidget(this, widgetEdit);
+```
