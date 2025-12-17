@@ -47,21 +47,17 @@ One core use of actions is to make plugin state serializable and easily saved. E
 3. **Parameter Linking and Communication**</br>
 Actions are also the mechanism for ManiVault’s interactive linking of parameters between plugins. If two plugins have actions of the same type (e.g. a **DecimalAction** controlling a certain parameter), ManiVault allows the user to connect them so that one shared value drives both plugins. The system’s messaging API uses actions as the endpoints for these connections. For example, the Mean-Shift clustering plugin and a Scatterplot view plugin might both have a “Sigma” parameter (one in an analysis context, one in a visualization context). In *Studio* mode, the Sigma action from one plugin is *published* and *subscribed* to from the other. From that point on, the two are linked – adjusting the value in one UI automatically updates the other and vice versa.<br/><br/> 
 The underlined labels on actions indicate that an action can be *published* or *subscribed* (meaning it’s eligible for linking):<br/>
-![Underlined action labels](assets/mean_shift_gui.png)<br/>
-*Actions with underlined styling have connection options (this assumes studio mode has been turnd on)*<br/><br/>
+![Underlined action labels](https://github.com/ManiVaultStudio/DeveloperWiki/blob/master/assets/mean_shift_gui.png)<br/><br/>
 ManiVault italicizes the action’s label once connected:<br/>
-![Connected action](mean_shift_sigma_connected.png)<br/>
-*Actions with italicized label are connected to another action*
-<br/><br/>
+![Connected action](https://github.com/ManiVaultStudio/DeveloperWiki/blob/master/assets/mean_shift_sigma_connected.png)<br/><br/>
 Users can click an action’s label to get a menu for *publishing* it to a shared parameter pool or *subscribing* it to an existing shared parameter:<br/>
-![Context menu](mean_shift_connection_gui.png)<br/>
-*Users can publish itself, connect to another action, disconnect and edit its properties*<br/><br/>
+![Context menu](https://github.com/ManiVaultStudio/DeveloperWiki/blob/master/assets/mean_shift_connection_gui.png)<br/><br/>
 In summary, actions double as communication conduits: by using actions for plugin parameters, you automatically enable those parameters to be shared and synchronized across modules (a key design goal of **ManiVault Studio**).
 
 4. **Exposing Data-Driven Actions**<br/>
-Beyond plugin settings, actions can represent operations attached to data objects. For instance, an analytics plugin might attach a **TriggerAction** to a data model (say, a “Refine clustering” button attached to a clustering result). Other plugins that deal with that data can detect the attached action and present a GUI control for it in context:
-![Refine analysis plugin from view plugin](scatterplot_refine_hsne.png)<br/>
+Beyond plugin settings, actions can represent operations attached to data objects. For instance, an analytics plugin might attach a **TriggerAction** to a data model (say, a “Refine clustering” button attached to a clustering result). Other plugins that deal with that data can detect the attached action and present a GUI control for it in context:<br/>
+![Refine analysis plugin from view plugin](https://github.com/ManiVaultStudio/DeveloperWiki/blob/master/assets/scatterplot_refine_hsne.png)<br/>
 *The scatterplot view plugin exposes actions from the HSNE analysis plugin*<br/><br/>
 ManiVault’s [core](https://github.com/ManiVaultStudio/core/) manages these links so that a view plugin can show, for example, a context menu item “Refine Clustering” if it finds that action on a dataset, even though the action’s logic lives in the analytics plugin. This is an advanced use, but it shows that actions are not limited to static plugin panels – they can also enable cross-plugin functionality by surfacing one plugin’s capabilities inside another’s interface. In short, actions help decouple functionality: any plugin can offer actions (parameters or triggers) that other plugins can discover and incorporate, fostering an extensible, interconnected system.
 
-To summarize, ManiVault’s action blocks are used to build plugin UIs that are consistent, easily saved/loaded, and inherently shareable or linkable. They reduce the engineering effort for plugin developers (since common GUI and state-handling code is already done) and empower end-users with flexible workflows (linking parameters on the fly, saving presets, etc.).on GUI and state-handling code is already done) and empower end-users with flexible workflows (linking parameters on the fly, saving presets, etc.).
+To summarize, ManiVault’s action blocks are used to build plugin UIs that are consistent, easily saved/loaded, and inherently shareable or linkable. They reduce the engineering effort for plugin developers (since common GUI and state-handling code is already done) and empower end-users with flexible workflows (linking parameters on the fly, saving presets, etc.).
