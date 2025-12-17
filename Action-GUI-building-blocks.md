@@ -27,9 +27,7 @@ Actions aren’t just static UI controls – they carry metadata and integration
 
 Each action has a title (used as its label in the UI) and an internal ID. The title is displayed next to the widget (and is interactive for linking/sharing as discussed later).
 
-Actions know whether they are public or private in scope. A public action’s value can be shared with other plugins, whereas a private action is local to the plugin
-[manivault.studio](https://www.manivault.studio/apireference/classhdps_1_1gui_1_1_string_action.html#a881b46415ef708147f61e48cba775224acc8fbdf588f8cda64966ea5a6053fe5f#:~:text=Image%3A%20,12%20%2C%20Public)
-. By default, most plugin settings actions are private until the user or developer marks them public.
+Actions know whether they are public or private in scope. A public action’s value can be shared with other plugins, whereas a private action is local to the plugin. By default, most plugin settings actions are private until the user or developer marks them public.
 
 Actions emit signals when their value changes or when other state toggles happen (enabled/disabled, visibility changes, etc.), allowing the plugin logic to react to user input without manual GUI wiring.
 
@@ -49,7 +47,7 @@ One core use of actions is to make plugin state serializable and easily saved. E
 3. **Parameter Linking and Communication**</br>
 Actions are also the mechanism for ManiVault’s interactive linking of parameters between plugins. If two plugins have actions of the same type (e.g. a **DecimalAction** controlling a certain parameter), ManiVault allows the user to connect them so that one shared value drives both plugins. The system’s messaging API uses actions as the endpoints for these connections. For example, the Mean-Shift clustering plugin and a Scatterplot view plugin might both have a “Sigma” parameter (one in an analysis context, one in a visualization context). In *Studio* mode, the Sigma action from one plugin is *published* and *subscribed* to from the other. From that point on, the two are linked – adjusting the value in one UI automatically updates the other and vice versa.<br/><br/> 
 The underlined labels on actions indicate that an action can be *published* or *subscribed* (meaning it’s eligible for linking):<br/>
-![Underlined action labels](mean_shift_gui.png)<br/>
+![Underlined action labels](assets/mean_shift_gui.png)<br/>
 *Actions with underlined styling have connection options (this assumes studio mode has been turnd on)*<br/><br/>
 ManiVault italicizes the action’s label once connected:<br/>
 ![Connected action](mean_shift_sigma_connected.png)<br/>
@@ -66,4 +64,4 @@ Beyond plugin settings, actions can represent operations attached to data object
 *The scatterplot view plugin exposes actions from the HSNE analysis plugin*<br/><br/>
 ManiVault’s [core](https://github.com/ManiVaultStudio/core/) manages these links so that a view plugin can show, for example, a context menu item “Refine Clustering” if it finds that action on a dataset, even though the action’s logic lives in the analytics plugin. This is an advanced use, but it shows that actions are not limited to static plugin panels – they can also enable cross-plugin functionality by surfacing one plugin’s capabilities inside another’s interface. In short, actions help decouple functionality: any plugin can offer actions (parameters or triggers) that other plugins can discover and incorporate, fostering an extensible, interconnected system.
 
-To summarize, ManiVault’s action blocks are used to build plugin UIs that are consistent, easily saved/loaded, and inherently shareable or linkable. They reduce the engineering effort for plugin developers (since common GUI and state-handling code is already done) and empower end-users with flexible workflows (linking parameters on the fly, saving presets, etc.).
+To summarize, ManiVault’s action blocks are used to build plugin UIs that are consistent, easily saved/loaded, and inherently shareable or linkable. They reduce the engineering effort for plugin developers (since common GUI and state-handling code is already done) and empower end-users with flexible workflows (linking parameters on the fly, saving presets, etc.).on GUI and state-handling code is already done) and empower end-users with flexible workflows (linking parameters on the fly, saving presets, etc.).
