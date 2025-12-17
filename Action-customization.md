@@ -81,7 +81,15 @@ or during widget creation:
 auto decimalAction = new DecimalAction(this, "My decimal");
 
 // Create the lambda that will be executed immediately after creation
-auto widgetEdit = []() -> void {
+auto widgetEdit = [this](WidgetAction* action, QWidget* widget) -> void {
+    auto spinBoxWidget = widget->findChild<QSpinBox*>("SpinBox");
+
+    Q_ASSERT(spinBoxWidget);
+
+    if (!spinBoxWidget )
+        return;
+
+    // Your widget customization goes here...
 };
 
 // Widget configuration function widgetEdit will be executed immediately after creation
