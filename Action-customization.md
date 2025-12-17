@@ -2,7 +2,7 @@
 When the action GUI is created, widget flags are used to establish what is shown on the screen and how. Generally speaking, there are three ways in which to specify these widget flags:
 
 ### 1. Default widget flags
-Default widget flags are used to determine the default action GUI. For example, the default widget flags of the decimal [DecimalAction](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/actions/DecimalAction.h) (derived from [NumericalAction](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/actions/NumericalAction.h)) yield the following GUI:
+Default widget flags are used to determine the default action GUI. For example, the default widget flags of the decimal [mv::gui::DecimalAction](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/actions/DecimalAction.h) (derived from [mv::gui::NumericalAction](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/actions/NumericalAction.h)) yield the following GUI:
 
 ![Decimal action with default widget flags](https://github.com/ManiVaultStudio/DeveloperWiki/blob/master/assets/decimal_action_default_widget_flags.png)<br/>
 *This is what the decimal action looks like with default widget flags (`DecimalAction::WidgetFlag::SpinBox | DecimalAction::WidgetFlag::Slider`)*
@@ -18,14 +18,17 @@ Default widget flags are used to determine the default action GUI. For example, 
 <strong>Example: customizing the default look and feel of a decimal action</strong><br/>
 </summary>
 
-```
+```cpp
+// Create the decimal actions
 auto decimalActionDefault = new DecimalAction(this, "Decimal action (default flags)");
 auto decimalActionSpinbox = new DecimalAction(this, "Decimal action (spinbox only)");
 auto decimalActionSlider  = new DecimalAction(this, "Decimal action (slider only)");
 
+// Set default widget flags
 decimalActionSpinbox->setDefaultWidgetFlags(DecimalAction::WidgetFlag::SpinBox);
 decimalActionSlider->setDefaultWidgetFlags(DecimalAction::WidgetFlag::Slider);
 
+// Add the action widgets to the widget layout
 layout->addWidget(decimalActionDefault->createWidget(this));
 layout->addWidget(decimalActionSpinbox->createWidget(this));
 layout->addWidget(decimalActionSlider->createWidget(this));
@@ -34,24 +37,27 @@ layout->addWidget(decimalActionSlider->createWidget(this));
 </details>
 
 ### 2. During the creation of the action's widget
-The look and feel of an action's GUI can also be modified when creating the action widget. This achieved by supplying `WidgetAction::createWidget()` with additional widget flags. Building on the previous example, the code then becomes:
+The look and feel of an action's GUI can also be modified when creating the action widget. This is achieved by supplying `WidgetAction::createWidget()` with additional widget flags. Building on the previous example, the code then becomes:
 
-```
+```cpp
+
+// Create a single decimal action
 auto decimalAction = new DecimalAction(this, "Decimal action");
 
 // Add decimal action widget with spinbox and slider
-layout->addWidget(decimalAction ->createWidget(this, DecimalAction::WidgetFlag::Default));
+layout->addWidget(decimalAction->createWidget(this, DecimalAction::WidgetFlag::Default));
 
 // Add decimal action widget with spinbox only
-layout->addWidget(decimalAction ->createWidget(this, DecimalAction::WidgetFlag::Spinbox));
+layout->addWidget(decimalAction->createWidget(this, DecimalAction::WidgetFlag::Spinbox));
 
 // Add decimal action widget with slider only
-layout->addWidget(decimalAction ->createWidget(this, DecimalAction::WidgetFlag::Slider));
+layout->addWidget(decimalAction->createWidget(this, DecimalAction::WidgetFlag::Slider));
 ```
+
 ### 3. When adding an action to a group-based action 
 When an action is added to a [mv::gui::GroupAction](https://github.com/ManiVaultStudio/core/blob/master/ManiVault/src/actions/GroupAction.h) derived action, custom widget flags can be specified (effectively overriding the default widget flags):
 
-```
+```cpp
 // Create the group and decimal actions
 auto decimalActions = new HorizontalGroupAction(this, "Decimal actions");
 auto decimalActionA = new DecimalAction(this, "Decimal action A");
@@ -65,6 +71,5 @@ decimalActions->addAction(decimalActionB, DecimalAction::WidgetFlag::LineEdit); 
 layout->addWidget(decimalActions->createWidget(this));
 ```
 
-
-
 ## Customization using widget post-processing
+
