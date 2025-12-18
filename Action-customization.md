@@ -95,3 +95,11 @@ auto widgetEdit = [this](WidgetAction* action, QWidget* widget) -> void {
 // Widget configuration function widgetEdit will be executed immediately after creation
 action->createWidget(this, widgetEdit);
 ```
+;
+
+    if (!spinBoxWidget )
+        return;
+
+    // Your widget customization goes here...
+};
+```
