@@ -15,7 +15,7 @@
 - [Dropping datasets on the plugin](https://github.com/ManiVaultStudio/PublicWiki/wiki/Dropping-Datasets)
 - [Learning center]() (coming soon!)
 - [Action GUI building blocks](https://github.com/ManiVaultStudio/PublicWiki/wiki/action-gui-building-blocks)
-  - [Action Customization](Action-customization.md)
+  - [[Action Customization]]
 # Building applications
 - [App customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/App-Customization)
 - [Splash screen customization](https://github.com/ManiVaultStudio/PublicWiki/wiki/Splash-screen-Customization)
