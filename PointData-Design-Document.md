@@ -35,11 +35,16 @@ mdata::Store
  |-- mdata::DenseChunkedStore      (TensorStore, disk-backed, chunked)
 ```
 
-**Frame** - Main representation of the matrix, defines the external API.
+**Frame** - Main representation of the matrix, defines the external API and contains a Store backend object.
+
 **Store** - Abstract template for data backend (dense, sparse, chunked), defines the internal API
-**DenseStore** - Stores data in a variant of vectors. This is contiguous dense data, stored in memory.
-**SparseStore** - Stores data in a CSR sparse data format. This consists of three separate lists of contiguous data, stored in memory.
-**DenseChunkedStore** - Forwards API functions to TensorStore functions.
+
+    **DenseStore** - Stores data in a variant of vectors. This is contiguous dense data, stored in memory.
+
+    **SparseStore** - Stores data in a CSR sparse data format. This consists of three separate lists of contiguous data, stored in memory.
+
+    **DenseChunkedStore** - Forwards API functions to TensorStore functions.
+
 **View** - Represents a block-view on a Frame matrix. Main user-facing access point, users can only interact with the data through such a view. Views can be unindexed (full data), row indexed (subset) and column indexed (feature subset). Whether the view represents the full data or a subset should be opaque to the user, and they should be able to interact with every view as if it is a matrix in itself. Views should therefore resolve all their indices internally to the actual data values, and users should never have to manually resolve these.
 
 # API Design
