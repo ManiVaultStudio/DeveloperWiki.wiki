@@ -11,6 +11,9 @@
 * Focus on simple and understandable API functions, while still allowing for highly performant code.
 * Focus on row-based access (investigate whether we do more row-based access or column-based)
 
+### Additional requirement suggestions
+__Put your requirement suggestions here..__
+
 # Potential solution
 Data library with interchangeable backends for different types of data (dense, sparse, chunked).
 
