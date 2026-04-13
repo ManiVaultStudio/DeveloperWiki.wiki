@@ -77,6 +77,10 @@ The datatype of the argument is size_t to support sparse data indexing and be fu
 ```Cpp
 std::vector<float> column(size_t col) const;
 ```
+
+#### Design considerations
+If all of our data stores are optimized for row-based accessing, column access can be significantly slower. It is important this is mentioned in the corresponding documentation to this function. Still, having a convenience function to access a column of the data is very useful in a lot of cases. The function signature is based on the design considerations of row-based access.
+
 ### Subset creation
 #### Proposed signature
 ```Cpp
