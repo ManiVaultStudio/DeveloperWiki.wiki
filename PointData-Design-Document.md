@@ -68,6 +68,10 @@ After benchmarking the following performance scenarios were observed:
 
 In general a tradeoff has to be made between the simplicity and performance of the API. Therefore, a good solution would be to provide the simple copy version in the basic API, and have an in-place visit function in the advanced API, that allows power-users to maximize performance (because zero-copy). Hence, this row function always returns a float copy of the row.
 
+Rather than making the vector<float> a parameter to the function to prevent copying on return, in modern C++ this is no longer a concern due to guaranteed copy elision (NRVO), resulting in a cleaner function signature.
+
+The datatype of the argument is size_t to support sparse data indexing and be future proof.
+
 ### Column access
 #### Proposed signature
 ```Cpp
