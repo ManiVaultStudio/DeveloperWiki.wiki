@@ -31,3 +31,4 @@
 - [Best practices: version control](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/Best-practices-for-version-control)
 - [Available Plugins](https://github.com/ManiVaultStudio/PublicWiki/wiki/Available-Plugins)
 - [Sentry Support](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/sentry-support)
+- [Point-data Design Document](https://github.com/ManiVaultStudio/DeveloperWiki/wiki/PointData-Design-Document)
