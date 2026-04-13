@@ -1,5 +1,7 @@
 # Requirements
 ### Functional
+* Storage of different **numerical** data types (whole matrix same datatype)
+* Metadata is stored separately from the numerical data matrix
 * Data backend support:
    1. Dense contiguous storage
    2. Sparse storage (CSR)
