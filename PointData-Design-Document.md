@@ -6,6 +6,7 @@ Data backend support:
 3. Disk-backed chunked storage (TensorStore)
 
 ### Non-functional
+* Focus on simple and understandable API functions, while still allowing for highly performant code.
 * Focus on row-based access (investigate whether we do more row-based access or column-based)
 
 # Potential solution
