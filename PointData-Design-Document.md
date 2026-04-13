@@ -1,9 +1,9 @@
 # Requirements
 ### Functional
 * Data backend support:
-1. Dense contiguous storage
-2. Sparse storage (CSR)
-3. Disk-backed chunked storage (TensorStore)
+   1. Dense contiguous storage
+   2. Sparse storage (CSR)
+   3. Disk-backed chunked storage (TensorStore)
 
 ### Non-functional
 * Focus on simple and understandable API functions, while still allowing for highly performant code.
