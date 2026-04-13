@@ -52,24 +52,21 @@ std::vector<float> row(size_t row) const;
 ```
 
 #### Design considerations
-For the sake of efficiency it would be ideal if we could return a view on the row, rather than
-a copy. However, since we support a variant of vectors of different data types the question is
-how we would return a view on the row. One possibility is an std::span<T> providing typed
-access, however this requires knowing the stored data type, and dealing with all the possible
-data types in every class that calls this function. Another option is a row-view object internally
-storing an std::span<> with the right datatype and providing a valueAt() function to retrieve
-elements from it on the fly. Since the caller typically doesn’t want to bother itself with what
-datatype is stored in there, valueAt() would like return a float and perform a conversion, or it
-could be a template function to retrieve your datatype of choice, still with a conversion.
-The question is then what the access pattern to this row would generally be like. If it is
-common to request a row but not access all elements within it, then returning a view of a row
-would be more efficient. However, if it is more common to request the row and use all values
-within (maybe multiple times), then it might be more efficient to return a float copy of the row,
-which only does the conversion once.
-Given these two access patterns, it might be useful to provide both options. Both options
-could also be unified in a single RowData object, which either stores a std::span<float> view
-of the row in case the dataset is made of floats (which is very common) or a std::vector<float>
-copy of the row (in case the dataset is of a different data type).
+For the sake of efficiency it would be ideal if we could return a view on the row, rather than a copy. However, since we support multiple different data types the question is how we would return a view on the row. One possibility is an std::span<T> providing typed access, however this requires knowing the stored data type, and dealing with all the possible data types in every class that calls this function. Another option is a row-view object internally
+storing an std::span<> with the right datatype and providing a valueAt() function to retrieve elements from it on the fly. Since the caller typically doesn’t want to bother itself with what datatype is stored in there, valueAt() would like return a float and perform a conversion, or it could be a template function to retrieve your datatype of choice, still with a conversion.
+
+The question is then what the access pattern to this row would generally be like. If it is common to request a row but not access all elements within it, then returning a view of a row would be more efficient. However, if it is more common to request the row and use all values within (maybe multiple times), then it might be more efficient to return a float copy of the row, which only does the conversion once.
+
+Given these two access patterns, it might be useful to provide both options. Both options could also be unified in a single RowData object, which either stores a std::span<float> view of the row in case the dataset is made of floats (which is very common) or a std::vector<float>
+copy of the row (in case the dataset is of a different data type). The downside of this approach is that it is not very transparent to the user what the lifetime of the returned data is, nor the efficiency of access to it.
+
+After benchmarking the following performance scenarios were observed:
+1. Data is stored as float, and a float view is returned (Fastest)
+2. Data is stored as float, and a copy of the row is returned (30% Slower)
+3. Data is stored as another data type, and a copy of the row is returned (Similar to 2.)
+4. Data is stored as another data type, and a view of the row is returned (30% Slower than 2/3)
+
+In general a tradeoff has to be made between the simplicity and performance of the API. Therefore, a good solution would be to provide the simple copy version in the basic API, and have an in-place visit function in the advanced API, that allows power-users to maximize performance (because zero-copy). Hence, this row function always returns a float copy of the row.
 
 ### Column access
 #### Proposed signature
