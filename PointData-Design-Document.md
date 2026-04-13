@@ -116,3 +116,10 @@ auto genes = dataset.selectColumns(geneIndices);
 auto subset = dataset.select(cellIndices, geneIndices);
 ```
 ## Advanced API
+
+#### Proposed signature
+```Cpp
+    template <typename F>
+    void visitRow(std::size_t row, F&& f) const
+```
+
