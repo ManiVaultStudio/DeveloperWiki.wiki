@@ -26,6 +26,16 @@ classes from having to worry about most of these. In addition, multiple plugins 
 to use this kind of data storage system without necessarily wanting the whole plugin wrapper
 that’s around it.
 
+## Format
+```Cpp
+mdata::Frame / Table / Matrix / ?
+mdata::View
+mdata::Store
+ |-- mdata::DenseStore      (contiguous, in-memory)
+ |-- mdata::SparseStore     (sparse, in-memory)
+ |-- mdata::DenseChunkedStore      (TensorStore, disk-backed, chunked)
+```
+
 # API Design
 ## Basic API
 ### Scalar access
