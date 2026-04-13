@@ -116,10 +116,14 @@ auto genes = dataset.selectColumns(geneIndices);
 auto subset = dataset.select(cellIndices, geneIndices);
 ```
 ## Advanced API
+This section defines the advanced API. This API is meant to be limited in the number of functions to avoid pollution of the function list, while still keeping full flexibility. As of yet, therefore we propose only one advanced function `visitRow` which allows visiting every value in the data store in-place (no copies, no conversions) by providing a lambda function acting directly upon the datastore.
 
 #### Proposed signature
 ```Cpp
     template <typename F>
     void visitRow(std::size_t row, F&& f) const
 ```
+
+#### Example usage
+**TBD**
 
