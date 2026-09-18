@@ -13,7 +13,7 @@ You can get started using the system with a selection of plug-ins right now by d
 
 ## Developing with the system
 ### Requirements
-* [**Qt 6.8.3**](https://www.qt.io/download)
+* [**Qt 6.10.3**](https://www.qt.io/download)
 
 ### Usage
 The easiest way to get started developing with ManiVault is to use the [**Development Bundle**](https://github.com/ManiVaultStudio/DevBundle).
